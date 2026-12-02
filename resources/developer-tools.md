@@ -188,6 +188,7 @@
 - [Brag](https://github.com/latent-spaces/brag) — open-source product demo video generator
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Blender integration for Claude and MCP clients
 - [OpenAI Dots](https://openai.com/index/introducing-dots/) — Astra 6 visual workflow for presentations and 3D creation
+- [Orkas](https://orkas.ai/?source=gh_curateddesign) — desktop workspace with specialist AI agents for interface design and video production
 
 ## More
 
