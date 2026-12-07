@@ -99,7 +99,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide and PR flow.
 ## Deploy
 
 Push to `main` → GitHub Actions (test + build) → Cloudflare Pages →
-https://design.ghuf.app. Non-main branches get preview deployments.
+https://design.ghuf.app. Pull requests run test + build only; deploys happen
+on `main`.
 
 ## License
 
