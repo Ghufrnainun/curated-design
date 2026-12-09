@@ -491,7 +491,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Brag](https://github.com/latent-spaces/brag) — open-source product demo video generator
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Blender integration for Claude and MCP clients
 - [OpenAI Dots](https://openai.com/index/introducing-dots/) — Astra 6 visual workflow for presentations and 3D creation
-- [Orkas](https://orkas.ai/?source=gh_curateddesign) — desktop workspace with specialist AI agents for interface design and video production
+- [Orkas](https://orkas.ai/) — desktop workspace with specialist AI agents for interface design and video production
 - [openmotion.design](https://openmotion.design/)
 - [Gooey (Jakub Antalik)](https://gooey.jakubantalik.com/)
 - [Kitbitz](https://kitbitz.art/)
