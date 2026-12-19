@@ -476,6 +476,8 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Anime.js](https://animejs.com) — JavaScript animation engine
 - [Get ArtCraft](https://getartcraft.com/apps) — open-source creative apps
 - [Pic2SVG](https://pic2svg.com) — image to SVG converter (raster to vector)
+- [SpokesX Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — browser 9:16, 1:1 and 16:9 social video UI safe-zone previewer
+- [PixelArtHive](https://pixelarthive.com/) — convert images to pixel art and upscale sprites without blurring edges
 - [Refero Styles](https://styles.refero.design) — DESIGN.md examples for AI agents
 - [TypeUI](https://typeui.sh) — open-source CLI to generate/manage DESIGN.md & SKILL.md for AI coding
 - [designmd.supply](https://designmd.supply) — turn any public domain into an AI-ready DESIGN.md
@@ -492,6 +494,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Blender integration for Claude and MCP clients
 - [OpenAI Dots](https://openai.com/index/introducing-dots/) — Astra 6 visual workflow for presentations and 3D creation
 - [Orkas](https://orkas.ai/) — desktop workspace with specialist AI agents for interface design and video production
+- [Kite (kite.new)](https://kite.new) — agent-first design tool: AI agents connect via hosted MCP and draw editable layers on the same canvas the team edits
 - [openmotion.design](https://openmotion.design/)
 - [Gooey (Jakub Antalik)](https://gooey.jakubantalik.com/)
 - [Kitbitz](https://kitbitz.art/)
