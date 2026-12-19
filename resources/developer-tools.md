@@ -189,6 +189,7 @@
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Blender integration for Claude and MCP clients
 - [OpenAI Dots](https://openai.com/index/introducing-dots/) — Astra 6 visual workflow for presentations and 3D creation
 - [Orkas](https://orkas.ai/) — desktop workspace with specialist AI agents for interface design and video production
+- [Kite (kite.new)](https://kite.new) — agent-first design tool: AI agents connect via hosted MCP and draw editable layers on the same canvas the team edits
 
 ## More
 
