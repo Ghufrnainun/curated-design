@@ -11,9 +11,9 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Base UI](https://base-ui.com/)
 - [React Aria](https://react-spectrum.adobe.com/react-aria/)
 - [Headless UI](https://headlessui.com/)
-- [Reach UI](https://reach.tech/)
+- [Reach UI](https://github.com/reach/reach-ui) — accessible React components (no longer maintained)
 - [Ariakit](https://ariakit.org/)
-- [Park UI](https://park-ui.com/)
+- [Park UI](https://github.com/chakra-ui/park-ui)
 - [Reka UI](https://reka-ui.com/)
 - [Zag](https://zagjs.com/)
 - [Oruga UI](https://oruga-ui.com/)
@@ -28,7 +28,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [PrimeReact](https://primereact.org/)
 - [React Bootstrap](https://react-bootstrap.github.io/)
 - [Blueprint UI](https://blueprintjs.com/)
-- [Elastic UI](https://elastic.github.io/eui/)
+- [Elastic UI](https://eui.elastic.co/)
 - [Tamagui](https://tamagui.dev/)
 - [KumoUI](https://kumo-ui.com/)
 - [21st.dev](https://21st.dev/)
@@ -63,7 +63,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Shadcn Blocks](https://shadcnblocks.com)
 - [Shadcncraft](https://shadcncraft.com)
 - [Shadcn Studio](https://shadcnstudio.com)
-- [Watermelon UI](https://ui.watermelon.sh/) — 600+ free React components
+- [Watermelon UI](https://github.com/WatermelonCorp/watermelon-platform) — open-source React components and blocks
 - [Spectrum HQ UI](https://ui.spectrumhq.in)
 - [Rare UI](https://rareui.com)
 - [Tailark](https://tailark.com)
@@ -101,7 +101,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [LivelyIcons](https://livelyicons.com/)
 - [CSSVG Icons](https://icon.cssvg.com/)
 - [React UseAnimations](https://react.useanimations.com/)
-- [Motion Icons](https://motionicons.dev/)
+- [Motion Icons](https://github.com/Garvit1000/motion-icons)
 - [Morphicons](https://github.com/guillermolg00/morphicons) — universal icon morphing with spring physics
 - [Evil Charts](https://evilcharts.com)
 - [Dither Charts](https://www.tripwire.sh/dither-kit)
@@ -119,7 +119,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Oreo Avatars](https://oreo-design-avatar.vercel.app/)
 - [Dot Matrix Loaders](https://dotmatrix.zzzzshawn.cloud/)
 - [Boneyard](https://github.com/0xGF/boneyard) — auto-generated skeleton loading framework
-- [Audio UI](https://audio-ui.xyz)
+- [Audio UI](https://www.audio-ui.dev/)
 - [Soundcn](https://soundcn.xyz)
 - [UI SFX](https://github.com/romainsimon/uisfx) — semantic sound effects for interfaces
 - [Page Mascot](https://koboyo.com/page-mascot) — React mascot that follows your cursor, blinks when poked, 52 characters
@@ -168,14 +168,13 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Bulma](https://bulma.io/)
 - [Semantic UI](https://semantic-ui.com/)
 - [Toolcraft](https://toolcraft.sh/)
-- [Stackshift](https://stackshift.dev/)
 - [Bloub](https://bloub.vercel.app)
 - [Cuelume](https://cuelume.dev/)
 - [Amicro](https://amicro.vercel.app/)
 - [Devl](https://www.devl.dev)
 - [Interior](https://www.interior.dev)
 - [Pryzm Design](https://www.pryzm.design/)
-- [Pixel Perfect](https://www.pixel-perfect.space)
+- [Pixel Perfect](https://github.com/vansh-nagar/Pixel-Perfect)
 - [Fluid Functionality](https://www.fluidfunctionalism.com)
 - [AI CSS](https://www.aicss.dev)
 - [Astryx Design](https://astryx.atmeta.com/)
@@ -208,7 +207,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Awwwards](https://www.awwwards.com/)
 - [Mobbin](https://mobbin.com/)
 - [Land Book](https://land-book.com/)
-- [Godly](https://godly.website/)
+- [Godly](https://godly.design/)
 - [SiteInspire](https://siteinspire.com/)
 - [Curated Design](https://curated.design/)
 - [CollectUI](https://collectui.com)
@@ -272,8 +271,6 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Brand Guidelines](https://brandguidelines.net/)
 - [The Brand Identity](https://the-brandidentity.com/)
 - [Fonts In Use](https://fontsinuse.com/)
-- [MNMM](https://mnmm.xyz/)
-- [Ogpedia](https://ogpedia.xyz/)
 - [Iconly](https://iconly.design) — 900+ curated logos
 - [Font In Logo](https://fontinlogo.com) — typefaces behind the best logos
 - [LogoToUse](https://logotouse.com) — logo & identity references
@@ -335,7 +332,7 @@ Curated directory of design resources. Grouped by category. Each line is
 
 - [tints.dev](https://tints.dev)
 - [Poline](https://meodai.github.io/poline/)
-- [Palettes (vis4)](https://vis4.net/palettes)
+- [Palettes (vis4)](https://www.vis4.net/palettes/)
 - [Lutgen](https://lut.sh/app)
 - [Colour Contrast Checker](https://colourcontrast.cc)
 - [vibeprompts.dev](https://vibeprompts.dev/)
@@ -355,7 +352,6 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Fffuel](https://fffuel.co) — SVG generators & color tools
 - [Haikei](https://haikei.app) — generative SVG shapes/backgrounds
 - [Realtime Colors](https://www.realtimecolors.com) — preview palettes on live UI
-- [PatternKid](https://patternkid.com) — pattern generator
 - [Super Color Palette](https://supercolorpalette.com) — curated palettes
 - [Charco Design](https://www.charco.design/grads-v2) — gradient collections
 - [Hexful](https://hexful.com) — color conversion tools
@@ -485,7 +481,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Neuform](https://neuform.ai) — AI landing page builder with remix templates
 - [DesignMD](https://designmd.me) — generate DESIGN.md files with AI
 - [getdesign.md](https://getdesign.md) — DESIGN.md collection for AI coding agents
-- [Niblet](https://niblet.com) — UI design references for AI coding agents
+- [Niblet](https://niblet.pymodel.com/) — UI design references for AI coding agents
 - [DESIGNmd](https://designmd.ai) — design systems as Markdown for AI coding
 - [Impeccable](https://impeccable.style/) — design vocabulary and anti-slop frontend skill for agents
 - [Three.js Skills](https://github.com/cloudai-x/threejs-skills) — Three.js knowledge base skills for AI coding agents
