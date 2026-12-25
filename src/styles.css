@@ -299,7 +299,8 @@ button {
   border: 2px solid currentColor;
 }
 
-.tile[aria-pressed="true"]::after {
+.tile[aria-pressed="true"]::after,
+.tile[aria-current="page"]::after {
   background: currentColor;
 }
 

@@ -3,18 +3,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import url from "node:url";
+import { CATS } from "../src/categories.js";
 import { parseDirectory } from "./parse.mjs";
 
 const ROOT = path.resolve(path.dirname(url.fileURLToPath(import.meta.url)), "..");
 const RES_DIR = path.join(ROOT, "resources");
-// map resource filename -> output category key (also used by the UI in this order)
-const CATEGORIES = [
-  ["component-libraries.md", "Component Libraries"],
-  ["design-systems.md", "Design Systems"],
-  ["design-inspiration.md", "Design Inspiration"],
-  ["developer-tools.md", "Developer Tools"],
-  ["prompts.md", "Prompts"],
-];
+const CATEGORIES = CATS.map(({ file, key }) => [file, key]);
 
 // og:image values the hover preview should not use (the typographic fallback card looks better).
 // Kept here, not in og.json, so re-running fetch-og.mjs cannot bring them back.
@@ -128,9 +122,9 @@ function writeLlms(data) {
     "`[Name](url) — note`.",
     "",
   ];
-  for (const key of Object.keys(data)) {
+  for (const { key, slug } of CATS) {
     const count = data[key].length;
-    index.push(`- [${key}](${base}): ${count} resources`);
+    index.push(`- [${key}](${base}/${slug}/): ${count} resources`);
     full.push(`## ${key}`, "");
     for (const it of data[key]) {
       // Notes in resources/*.md already carry a leading "— " separator; strip it

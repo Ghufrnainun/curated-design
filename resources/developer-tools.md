@@ -178,7 +178,7 @@
 - [Neuform](https://neuform.ai) — AI landing page builder with remix templates
 - [DesignMD](https://designmd.me) — generate DESIGN.md files with AI
 - [getdesign.md](https://getdesign.md) — DESIGN.md collection for AI coding agents
-- [Design.MD Store](https://designmd-store.com) — AI-ready design system files
+<!-- Repeated 404 on 2026-12-25: - [Design.MD Store](https://designmd-store.com) — AI-ready design system files -->
 - [Niblet](https://niblet.com) — UI design references for AI coding agents
 - [DESIGNmd](https://designmd.ai) — design systems as Markdown for AI coding
 - [Impeccable](https://impeccable.style/) — design vocabulary and anti-slop frontend skill for agents
