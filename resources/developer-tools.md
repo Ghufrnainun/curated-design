@@ -189,6 +189,7 @@
 - [Higgsfield](https://higgsfield.ai/) — AI image and video generation suite with MCP
 - [Brag](https://github.com/latent-spaces/brag) — open-source product demo video generator
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Blender integration for Claude and MCP clients
+- [Seele AI](https://www.seeles.ai/) — generate 3D game props from text or reference images
 - [OpenAI Dots](https://openai.com/index/introducing-dots/) — Astra 6 visual workflow for presentations and 3D creation
 - [Orkas](https://orkas.ai/) — desktop workspace with specialist AI agents for interface design and video production
 - [Kite (kite.new)](https://kite.new) — agent-first design tool: AI agents connect via hosted MCP and draw editable layers on the same canvas the team edits
