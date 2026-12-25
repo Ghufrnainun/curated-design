@@ -5,7 +5,7 @@
 - [Awwwards](https://www.awwwards.com/)
 - [Mobbin](https://mobbin.com/)
 - [Land Book](https://land-book.com/)
-- [Godly](https://godly.website/)
+- [Godly](https://godly.design/)
 - [SiteInspire](https://siteinspire.com/)
 - [Curated Design](https://curated.design/)
 - [CollectUI](https://collectui.com)
@@ -72,8 +72,6 @@
 - [Brand Guidelines](https://brandguidelines.net/)
 - [The Brand Identity](https://the-brandidentity.com/)
 - [Fonts In Use](https://fontsinuse.com/)
-- [MNMM](https://mnmm.xyz/)
-- [Ogpedia](https://ogpedia.xyz/)
 - [Iconly](https://iconly.design) — 900+ curated logos
 - [Font In Logo](https://fontinlogo.com) — typefaces behind the best logos
 - [LogoToUse](https://logotouse.com) — logo & identity references

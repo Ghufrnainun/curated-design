@@ -4,7 +4,7 @@
 
 - [tints.dev](https://tints.dev)
 - [Poline](https://meodai.github.io/poline/)
-- [Palettes (vis4)](https://vis4.net/palettes)
+- [Palettes (vis4)](https://www.vis4.net/palettes/)
 - [Lutgen](https://lut.sh/app)
 - [Colour Contrast Checker](https://colourcontrast.cc)
 - [vibeprompts.dev](https://vibeprompts.dev/)
@@ -24,7 +24,6 @@
 - [Fffuel](https://fffuel.co) — SVG generators & color tools
 - [Haikei](https://haikei.app) — generative SVG shapes/backgrounds
 - [Realtime Colors](https://www.realtimecolors.com) — preview palettes on live UI
-- [PatternKid](https://patternkid.com) — pattern generator
 - [Super Color Palette](https://supercolorpalette.com) — curated palettes
 - [Charco Design](https://www.charco.design/grads-v2) — gradient collections
 - [Hexful](https://hexful.com) — color conversion tools
@@ -179,7 +178,7 @@
 - [DesignMD](https://designmd.me) — generate DESIGN.md files with AI
 - [getdesign.md](https://getdesign.md) — DESIGN.md collection for AI coding agents
 <!-- Repeated 404 on 2026-12-25: - [Design.MD Store](https://designmd-store.com) — AI-ready design system files -->
-- [Niblet](https://niblet.com) — UI design references for AI coding agents
+- [Niblet](https://niblet.pymodel.com/) — UI design references for AI coding agents
 - [DESIGNmd](https://designmd.ai) — design systems as Markdown for AI coding
 - [Impeccable](https://impeccable.style/) — design vocabulary and anti-slop frontend skill for agents
 - [Three.js Skills](https://github.com/cloudai-x/threejs-skills) — Three.js knowledge base skills for AI coding agents

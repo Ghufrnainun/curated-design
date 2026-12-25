@@ -8,9 +8,9 @@
 - [Base UI](https://base-ui.com/)
 - [React Aria](https://react-spectrum.adobe.com/react-aria/)
 - [Headless UI](https://headlessui.com/)
-- [Reach UI](https://reach.tech/)
+- [Reach UI](https://github.com/reach/reach-ui) — accessible React components (no longer maintained)
 - [Ariakit](https://ariakit.org/)
-- [Park UI](https://park-ui.com/)
+- [Park UI](https://github.com/chakra-ui/park-ui)
 - [Reka UI](https://reka-ui.com/)
 - [Zag](https://zagjs.com/)
 - [Oruga UI](https://oruga-ui.com/)
@@ -28,7 +28,7 @@
 - [PrimeReact](https://primereact.org/)
 - [React Bootstrap](https://react-bootstrap.github.io/)
 - [Blueprint UI](https://blueprintjs.com/)
-- [Elastic UI](https://elastic.github.io/eui/)
+- [Elastic UI](https://eui.elastic.co/)
 - [Tamagui](https://tamagui.dev/)
 - [KumoUI](https://kumo-ui.com/)
 - [21st.dev](https://21st.dev/)
@@ -66,7 +66,8 @@
 - [Shadcn Blocks](https://shadcnblocks.com)
 - [Shadcncraft](https://shadcncraft.com)
 - [Shadcn Studio](https://shadcnstudio.com)
-- [Watermelon UI](https://ui.watermelon.sh/) — 600+ free React components
+- [Watermelon UI](https://github.com/WatermelonCorp/watermelon-platform) — open-source React components and blocks
+ � open-source React components and blocks
 - [Spectrum HQ UI](https://ui.spectrumhq.in)
 - [Rare UI](https://rareui.com)
 - [Tailark](https://tailark.com)
@@ -110,7 +111,7 @@
 - [LivelyIcons](https://livelyicons.com/)
 - [CSSVG Icons](https://icon.cssvg.com/)
 - [React UseAnimations](https://react.useanimations.com/)
-- [Motion Icons](https://motionicons.dev/)
+- [Motion Icons](https://github.com/Garvit1000/motion-icons)
 - [Morphicons](https://github.com/guillermolg00/morphicons) — universal icon morphing with spring physics
 
 ## Charts, data and maps
@@ -137,7 +138,7 @@
 - [Oreo Avatars](https://oreo-design-avatar.vercel.app/)
 - [Dot Matrix Loaders](https://dotmatrix.zzzzshawn.cloud/)
 - [Boneyard](https://github.com/0xGF/boneyard) — auto-generated skeleton loading framework
-- [Audio UI](https://audio-ui.xyz)
+- [Audio UI](https://www.audio-ui.dev/)
 - [Soundcn](https://soundcn.xyz)
 - [UI SFX](https://github.com/romainsimon/uisfx) — semantic sound effects for interfaces
 - [Page Mascot](https://koboyo.com/page-mascot) — React mascot that follows your cursor, blinks when poked, 52 characters
@@ -207,14 +208,13 @@
 ## More components
 
 - [Toolcraft](https://toolcraft.sh/)
-- [Stackshift](https://stackshift.dev/)
 - [Bloub](https://bloub.vercel.app)
 - [Cuelume](https://cuelume.dev/)
 - [Amicro](https://amicro.vercel.app/)
 - [Devl](https://www.devl.dev)
 - [Interior](https://www.interior.dev)
 - [Pryzm Design](https://www.pryzm.design/)
-- [Pixel Perfect](https://www.pixel-perfect.space)
+- [Pixel Perfect](https://github.com/vansh-nagar/Pixel-Perfect)
 - [Fluid Functionality](https://www.fluidfunctionalism.com)
 - [AI CSS](https://www.aicss.dev)
 - [Astryx Design](https://astryx.atmeta.com/)
