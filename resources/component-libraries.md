@@ -125,6 +125,7 @@
 ## Effects and backgrounds
 
 - [Paper Shaders](https://shaders.paper.design/) — zero-dependency shaders
+- [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) — animated cloud and lightning background with a WGSL shader viewer
 - [PatternCraft](https://patterncraft.fun) — CSS background patterns
 - [Fold Gradient](https://github.com/mattrothenberg/fold-gradient)
 - [Super Visuals](https://www.figma.com/design/1RjQY50dy7t9SucZtAIb1p/Super-Visuals--Backgrounds-Library.) — backgrounds library for Figma

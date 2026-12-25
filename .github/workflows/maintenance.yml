@@ -1,0 +1,28 @@
+name: Weekly maintenance
+on:
+  schedule:
+    - cron: "17 23 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npm audit
+        if: ${{ !cancelled() }}
+      - run: node scripts/check-links.mjs
+        if: ${{ !cancelled() }}

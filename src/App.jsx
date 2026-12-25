@@ -1,14 +1,8 @@
 import { useMemo, useState, useRef, useEffect } from "react";
 import DESIGN_DATA from "./data.js";
 import { filterData, terms, ALL_LABEL } from "./filter.js";
+import { CATS, categoryPath, pageMetadata } from "./categories.js";
 
-const CATS = [
-  { key: "Component Libraries", slug: "components", label: "Component libraries", short: "Components", file: "component-libraries.md" },
-  { key: "Design Systems", slug: "systems", label: "Design systems", short: "Systems", file: "design-systems.md" },
-  { key: "Design Inspiration", slug: "inspiration", label: "Design inspiration", short: "Inspiration", file: "design-inspiration.md" },
-  { key: "Developer Tools", slug: "tools", label: "Developer tools", short: "Tools", file: "developer-tools.md" },
-  { key: "Prompts", slug: "prompts", label: "Prompts", short: "Prompts", file: "prompts.md" },
-];
 const ORDER = CATS.map((c) => c.key);
 const BY_KEY = Object.fromEntries(CATS.map((c) => [c.key, c]));
 const BY_SLUG = Object.fromEntries(CATS.map((c) => [c.slug, c]));
@@ -92,8 +86,9 @@ function groupsOf(cat) {
 }
 
 function readUrl() {
+  const slug = window.location.pathname.split("/")[1];
   const p = new URLSearchParams(window.location.search);
-  const cat = BY_SLUG[p.get("cat")]?.key ?? ALL_LABEL;
+  const cat = BY_SLUG[slug]?.key ?? BY_SLUG[p.get("cat")]?.key ?? ALL_LABEL;
   const g = p.get("group");
   const group = cat !== ALL_LABEL && groupsOf(cat).some(([n]) => n === g) ? g : null;
   return { q: p.get("q") ?? "", cat, group };
@@ -101,6 +96,7 @@ function readUrl() {
 
 function useTheme() {
   const [dark, setDark] = useState(() => {
+    if (typeof window === "undefined") return false;
     try {
       const saved = localStorage.getItem("design-theme");
       if (saved) return saved === "dark";
@@ -283,8 +279,10 @@ function ThemeIcon({ dark }) {
   );
 }
 
-export default function App() {
-  const initial = useMemo(readUrl, []);
+export default function App({ category }) {
+  const initial = useMemo(() => category
+    ? { q: "", cat: category, group: null }
+    : readUrl(), [category]);
   const [query, setQuery] = useState(initial.q);
   const [cat, setCat] = useState(initial.cat);
   const [group, setGroup] = useState(initial.group);
@@ -303,10 +301,10 @@ export default function App() {
   useEffect(() => {
     const p = new URLSearchParams();
     if (query.trim()) p.set("q", query.trim());
-    if (cat !== ALL_LABEL) p.set("cat", BY_KEY[cat].slug);
     if (group) p.set("group", group);
     const s = p.toString();
-    history.replaceState(null, "", s ? `?${s}` : window.location.pathname);
+    const path = categoryPath(BY_KEY[cat]);
+    history.replaceState(null, "", path + (s ? `?${s}` : "") + window.location.hash);
   }, [query, cat, group]);
 
   useEffect(() => {
@@ -326,6 +324,20 @@ export default function App() {
 
   const totals = useMemo(() => Object.fromEntries(ORDER.map((c) => [c, (DESIGN_DATA[c] || []).length])), []);
   const total = Object.values(totals).reduce((s, n) => s + n, 0);
+
+  useEffect(() => {
+    const { title, description, url, schema } = pageMetadata(BY_KEY[cat], totals[cat] ?? total);
+    document.title = title;
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", url);
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content", url);
+    for (const field of ["title", "description"]) {
+      const tags = document.querySelectorAll(`meta[name="${field}"], meta[property="og:${field}"], meta[name="twitter:${field}"]`);
+      for (const tag of tags) tag.content = field === "title" ? title : description;
+    }
+    const json = document.querySelector('script[type="application/ld+json"]');
+    if (json) json.textContent = JSON.stringify(schema);
+  }, [cat, total, totals]);
+
   const matches = useMemo(() => filterData(DESIGN_DATA, ORDER, cat, query, group), [cat, query, group]);
   const shown = Object.values(matches).reduce((s, a) => s + a.length, 0);
   const ts = useMemo(() => terms(query), [query]);
@@ -386,18 +398,23 @@ export default function App() {
             <span className="tile-name">Everything</span>
           </button>
           {CATS.map((c, i) => (
-            <button
+            <a
               key={c.key}
-              type="button"
+              href={categoryPath(c)}
               className="tile"
+              style={{ textDecoration: "none" }}
               data-cat={c.slug}
-              aria-pressed={cat === c.key}
-              onClick={() => browse(c.key)}
+              aria-current={cat === c.key ? "page" : undefined}
+              onClick={(event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                browse(c.key);
+              }}
             >
               <span className="tile-index">{pad(i + 1)}</span>
               <span className="tile-count">{totals[c.key]}</span>
               <span className="tile-name">{c.label}</span>
-            </button>
+            </a>
           ))}
         </div>
       </section>

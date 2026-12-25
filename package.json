@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build.mjs && vite build",
+    "build": "node scripts/build.mjs && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "test": "node --test test/*.test.mjs",
     "fetch:og": "node scripts/fetch-og.mjs"
