@@ -57,9 +57,12 @@ GitHub account is required.
 
 Guidelines:
 
-- Keep entries as one line: name + URL, then an optional short description
+- Keep entries as one line: name + URL, then a short description
   after a dash. The site shows it in the Description column.
-- Do not add resources that are paywalled, invitation-only, or broken.
+- Free, freemium, and paid resources are welcome in every category.
+- State the pricing model in the description. Mention any required account,
+  subscription, purchase, or credits. For freemium tools, explain what is free.
+- Do not add invitation-only resources or broken links.
 - Prefer the canonical homepage URL over a deep link.
 - Check the list for existing entries before adding, to avoid duplicates.
 

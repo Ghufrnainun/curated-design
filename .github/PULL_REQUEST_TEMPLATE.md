@@ -13,5 +13,6 @@
 
 - [ ] URL is the canonical resource (not a post about it)
 - [ ] No existing entry for the same URL
+- [ ] Description states pricing and any sign-in or credit requirements
 - [ ] `npm test` passes
 - [ ] `npm run build` runs clean
