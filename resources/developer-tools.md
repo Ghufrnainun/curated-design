@@ -168,6 +168,7 @@
 - [Pic2SVG](https://pic2svg.com) — image to SVG converter (raster to vector)
 - [SpokesX Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — browser 9:16, 1:1 and 16:9 social video UI safe-zone previewer
 - [PixelArtHive](https://pixelarthive.com/) — convert images to pixel art and upscale sprites without blurring edges
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — check how translated checkout labels fit at different widths and text sizes
 
 ## DESIGN.md for AI coding
 
