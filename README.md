@@ -2,7 +2,8 @@
 
 Curated directory of design resources, all in one place: component libraries,
 design systems, UI inspiration, developer tools, and AI design prompts.
-Every card links straight to the source. No accounts, no tracking, no bloat.
+Browse the directory without an account. Linked resources can be free,
+freemium, or paid and may require sign-in.
 
 **Live: https://design.ghuf.app**
 
@@ -19,7 +20,7 @@ directly at the resource itself, grouped by category:
 |---|---|
 | Component Libraries | 173 |
 | Design Inspiration | 123 |
-| Developer Tools | 178 |
+| Developer Tools | 179 |
 | Design Systems | 20 |
 | AI Design Prompts | 13 |
 
