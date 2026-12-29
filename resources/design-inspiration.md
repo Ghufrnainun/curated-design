@@ -100,6 +100,7 @@
 - [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — 54 copy-ready prompts for code-rendered video
 - [PDoom Video (mexicat)](https://github.com/mexicat/pdoom-video) — code-rendered music video source
 - [PDoom Video (JohnHeibel)](https://github.com/JohnHeibel/PDoomVideo) — source for a code-rendered music video
+- [NENE Video](https://nene.video/) — 60fps AI motion graphics studio in the browser: previews, local quick editor and read-only MCP storyboard tools are free, no sign-up; cloud renders need one-time credit packs ($9.90–$99)
 
 ## Components & playgrounds
 

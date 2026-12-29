@@ -19,8 +19,8 @@ directly at the resource itself, grouped by category:
 | Category | Count |
 |---|---|
 | Component Libraries | 173 |
-| Design Inspiration | 123 |
-| Developer Tools | 179 |
+| Design Inspiration | 124 |
+| Developer Tools | 180 |
 | Design Systems | 20 |
 | AI Design Prompts | 13 |
 
