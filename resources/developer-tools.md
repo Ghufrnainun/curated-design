@@ -29,6 +29,7 @@
 - [Hexful](https://hexful.com) — color conversion tools
 - [Backgrounds Supply](https://www.backgrounds.supply) — background collections
 - [Web Gradients](https://webgradients.com) — 180 gradient presets
+- [MakeToKnow Color Picker](https://maketoknow.com/color-picker-from-image/) — free browser color picker for photos and screenshots, copies HEX, RGB and CSS values, no account
 
 ## Easing & motion
 

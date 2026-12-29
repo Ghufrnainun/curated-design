@@ -293,6 +293,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — 54 copy-ready prompts for code-rendered video
 - [PDoom Video (mexicat)](https://github.com/mexicat/pdoom-video) — code-rendered music video source
 - [PDoom Video (JohnHeibel)](https://github.com/JohnHeibel/PDoomVideo) — source for a code-rendered music video
+- [NENE Video](https://nene.video/) — 60fps AI motion graphics studio in the browser: previews, local quick editor and read-only MCP storyboard tools are free, no sign-up; cloud renders need one-time credit packs ($9.90–$99)
 - [beUI Pro](https://pro.beui.dev/)
 - [Tweakcn](https://tweakcn.com/)
 - [Uiverse](https://uiverse.io/)
@@ -357,6 +358,7 @@ Curated directory of design resources. Grouped by category. Each line is
 - [Hexful](https://hexful.com) — color conversion tools
 - [Backgrounds Supply](https://www.backgrounds.supply) — background collections
 - [Web Gradients](https://webgradients.com) — 180 gradient presets
+- [MakeToKnow Color Picker](https://maketoknow.com/color-picker-from-image/) — free browser color picker for photos and screenshots, copies HEX, RGB and CSS values, no account
 - [Cubic Bezier](https://cubic-bezier.com)
 - [Bezier Easing Editor](https://gre.github.io/bezier-easing-editor/)
 - [easings.co](https://easings.co)
