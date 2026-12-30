@@ -60,8 +60,10 @@ Guidelines:
 - Keep entries as one line: name + URL, then a short description
   after a dash. The site shows it in the Description column.
 - Free, freemium, and paid resources are welcome in every category.
-- State the pricing model in the description. Mention any required account,
-  subscription, purchase, or credits. For freemium tools, explain what is free.
+- Start the description with Free, Freemium, or Paid. State any account,
+  subscription, purchase, or credit requirements. For freemium tools, explain
+  what is free. Use the pricing of the linked resource, such as free access to
+  a public visual reference.
 - Do not add invitation-only resources or broken links.
 - Prefer the canonical homepage URL over a deep link.
 - Check the list for existing entries before adding, to avoid duplicates.

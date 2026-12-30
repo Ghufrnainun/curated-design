@@ -5,525 +5,527 @@ Curated directory of design resources. Grouped by category. Each line is
 
 ## Component Libraries
 
-- [Radix UI](https://radix-ui.com/)
-- [Radix Themes](https://radix-ui.com/themes)
-- [Ark UI](https://ark-ui.com/)
-- [Base UI](https://base-ui.com/)
-- [React Aria](https://react-spectrum.adobe.com/react-aria/)
-- [Headless UI](https://headlessui.com/)
-- [Reach UI](https://github.com/reach/reach-ui) — accessible React components (no longer maintained)
-- [Ariakit](https://ariakit.org/)
-- [Park UI](https://github.com/chakra-ui/park-ui)
-- [Reka UI](https://reka-ui.com/)
-- [Zag](https://zagjs.com/)
-- [Oruga UI](https://oruga-ui.com/)
-- [Beautiful UI](https://www.beautifului.dev/) — AI-native primitives
-- [shadcn/ui](https://ui.shadcn.com/)
-- [ObsidianUI](https://obsidianui.dev) — React + Tailwind CSS components
-- [Chakra UI](https://chakra-ui.com/)
-- [Mantine](https://mantine.dev/)
-- [Ant Design](https://ant.design/)
-- [Material UI](https://mui.com/)
-- [Next UI / Hero UI](https://nextui.org/)
-- [PrimeReact](https://primereact.org/)
-- [React Bootstrap](https://react-bootstrap.github.io/)
-- [Blueprint UI](https://blueprintjs.com/)
-- [Elastic UI](https://eui.elastic.co/)
-- [Tamagui](https://tamagui.dev/)
-- [KumoUI](https://kumo-ui.com/)
-- [21st.dev](https://21st.dev/)
-- [beUI](https://beui.dev/)
-- [DaisyUI](https://daisyui.com/)
-- [Flowbite](https://flowbite.com/)
-- [React95](https://react95.io/)
-- [Rebass](https://rebassjs.org/)
-- [Theme UI](https://theme-ui.com/)
-- [Semantic UI React](https://react.semantic-ui.com/)
-- [Great UI](https://www.great-ui.com/)
-- [Badtz UI](https://www.badtz-ui.com/)
-- [Kokonut UI](https://kokonutui.com/)
-- [Canvas UI](https://canvasui.dev/)
-- [Oxbow UI](https://oxbowui.com/)
-- [Coss UI](https://coss.com/ui)
-- [Klarden UI](https://klarden.vercel.app)
-- [Soralabs UI](https://ui.soralabs.io.vn)
-- [Unlumen UI](https://ui.unlumen.com)
-- [Iconiq UI](https://iconiqui.com)
-- [Panel UI](https://panelui.dev)
-- [Opensource UI](https://opensourceui.in)
-- [UI Layouts](https://www.ui-layouts.com/) — 60+ accessible React, Next.js, and Tailwind CSS components
-- [Salt](https://www.saltdesignsystem.com/) — J.P. Morgan's open source design system
-- [Rsuite](https://rsuitejs.com/)
-- [Grommet](https://v2.grommet.io/)
-- [Evergreen](https://evergreen.segment.com/)
-- [React Mosaic](https://nomcopter.github.io/react-mosaic/) — tiling window manager for React
-- [Nexvyn UI](https://ui.nexvyn.dev) — React component library (Next.js, TypeScript, Tailwind)
-- [Spell UI](https://spell.sh) — sophisticated UI components for React + Tailwind
-- [Balsa UI](https://balsa-ui.com/) — agent-native UI library
-- [Shadcn Blocks](https://shadcnblocks.com)
-- [Shadcncraft](https://shadcncraft.com)
-- [Shadcn Studio](https://shadcnstudio.com)
-- [Watermelon UI](https://github.com/WatermelonCorp/watermelon-platform) — open-source React components and blocks
-- [Spectrum HQ UI](https://ui.spectrumhq.in)
-- [Rare UI](https://rareui.com)
-- [Tailark](https://tailark.com)
-- [Bencho](https://bencho.dev) — interactive UI blocks, live playground
-- [Componentry](https://componentry.dev)
-- [Trovecn](https://www.trovecn.dev/)
-- [Trophy](https://ui.trophy.so)
-- [Chand Hai Components](https://chanhdai.com/components)
-- [Originkit](https://www.originkit.dev)
-- [Blocks](https://blocks.so)
-- [Stisla](https://stisla.dev/)
-- [Aceternity UI](https://ui.aceternity.com/)
-- [Magic UI](https://magicui.design/)
-- [Animate UI](https://animate-ui.com/)
-- [Motion-Primitives](https://motion-primitives.com/)
-- [Motion](https://motion.dev) — animation library for React/JS/Vue (prev Framer Motion)
-- [Hover.dev](https://www.hover.dev/)
-- [MicroInteractions UI](https://www.microinteractionsui.com/)
-- [Annnimate](https://annnimate.com/)
-- [React Bits](https://reactbits.dev)
-- [Evil Buttons](https://evilbuttons.com) — animated shadcn/ui components with Motion
-- [Skiper UI](https://skiper-ui.com/)
-- [Vengeance UI](https://www.vengenceui.com/)
-- [useLayouts](https://uselayouts.com) — free animated React components (Framer Motion + Tailwind)
-- [Cult UI](https://cult-ui.com) — animated component library
-- [Animmaster Lib](https://animmasterlib.dev/)
-- [Transitions](https://transitions.dev)
-- [Jakub Antalik](https://github.com/jakubantalik) — animated React components suite
-- [MotionVibe Studio](https://www.motionvibe-studio.com/) — browser motion editor
-- [Tegaki](https://gkurt.com/tegaki/) — animated handwriting from any font
-- [AnimateIcons](https://animateicons.in/)
-- [Animated Icons by gorkem-bwl](https://animated-icons.vercel.app)
-- [Line MD](https://icon-sets.iconify.design/line-md/)
-- [Iconimate](https://iconimate.app/)
-- [LivelyIcons](https://livelyicons.com/)
-- [CSSVG Icons](https://icon.cssvg.com/)
-- [React UseAnimations](https://react.useanimations.com/)
-- [Motion Icons](https://github.com/Garvit1000/motion-icons)
-- [Morphicons](https://github.com/guillermolg00/morphicons) — universal icon morphing with spring physics
-- [Evil Charts](https://evilcharts.com)
-- [Dither Charts](https://www.tripwire.sh/dither-kit)
-- [Number Flow](https://number-flow.barvian.me/) — accessible animated number component for React
-- [Liveline](https://benji.org/liveline)
-- [Mapcn](https://www.mapcn.dev/)
-- [COBE](https://github.com/shuding/cobe) — 5KB WebGL interactive globe
-- [Paper Shaders](https://shaders.paper.design/) — zero-dependency shaders
-- [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) — animated cloud and lightning background with a WGSL shader viewer
-- [PatternCraft](https://patterncraft.fun) — CSS background patterns
-- [Fold Gradient](https://github.com/mattrothenberg/fold-gradient)
-- [Super Visuals](https://www.figma.com/design/1RjQY50dy7t9SucZtAIb1p/Super-Visuals--Backgrounds-Library.) — backgrounds library for Figma
-- [Blob Avatar](https://blobatar.dev)
-- [Avatars by Outpace Studio](https://avatars.outpacestudios.com)
-- [Oreo Avatars](https://oreo-design-avatar.vercel.app/)
-- [Dot Matrix Loaders](https://dotmatrix.zzzzshawn.cloud/)
-- [Boneyard](https://github.com/0xGF/boneyard) — auto-generated skeleton loading framework
-- [Audio UI](https://www.audio-ui.dev/)
-- [Soundcn](https://soundcn.xyz)
-- [UI SFX](https://github.com/romainsimon/uisfx) — semantic sound effects for interfaces
-- [Page Mascot](https://koboyo.com/page-mascot) — React mascot that follows your cursor, blinks when poked, 52 characters
-- [assistant-ui](https://assistant-ui.com) — React components for AI chat
-- [driver.js](https://driverjs.com) — product tours and feature highlights
-- [Ink (React CLI)](https://term.ink/) — React for command-line apps
-- [Element Plus](https://element-plus.org/)
-- [Naive UI](https://www.naiveui.com/)
-- [Semi Design](https://semi.design/)
-- [Arco Design](https://arco.design/)
-- [TDesign](https://tdesign.tencent.com/)
-- [Vant](https://vant-ui.github.io/)
-- [NutUI](https://nutui.jd.com/)
-- [Ant Design Vue](https://antdv.com/)
-- [iView / View Design](https://www.iviewui.com/)
-- [WeUI](https://github.com/Tencent/weui)
-- [Vux](https://vux.li/)
-- [Fusion Design](https://fusion.design/)
-- [Zent](https://zent.youzan.com/)
-- [HiUI](https://xiaomi.github.io/hiui/)
-- [Ant Design Mobile](https://mobile.ant.design/)
-- [Varlet](https://varletjs.org/)
-- [Vuetify](https://vuetifyjs.com/)
-- [PrimeVue](https://primevue.org/)
-- [Element UI](https://element.eleme.io/)
-- [BootstrapVue](https://bootstrap-vue.org/)
-- [Buefy](https://buefy.org/)
-- [Konsta UI](https://konstaui.com/)
-- [Quasar](https://quasar.dev/)
-- [Gestalt (Pinterest)](https://gestalt.pinterest.systems/)
-- [Paste (Twilio)](https://paste.twilio.design/)
-- [Spectrum (Adobe)](https://spectrum.adobe.com/)
-- [Fluent (Microsoft)](https://fluent2.microsoft.design/)
-- [Polaris (Shopify)](https://polaris.shopify.com/)
-- [Primer (GitHub)](https://primer.style/)
-- [Pajamas (GitLab)](https://design.gitlab.com/)
-- [Leafygreen (MongoDB)](https://www.mongodb.design/)
-- [Carbon (IBM)](https://carbondesignsystem.com/)
-- [Lightning (Salesforce)](https://lightningdesignsystem.com/)
-- [Ring UI (JetBrains)](https://jetbrains.github.io/ring-ui/)
-- [HIG (Autodesk)](https://github.com/Autodesk/hig) — design system repo, no updates since 2024
-- [Onsen UI](https://onsen.io/)
-- [NativeBase](https://nativebase.io/)
-- [Gluestack UI](https://gluestack.io/)
-- [Wix RN UI Lib](https://wix.github.io/react-native-ui-lib/)
-- [Bulma](https://bulma.io/)
-- [Semantic UI](https://semantic-ui.com/)
-- [Toolcraft](https://toolcraft.sh/)
-- [Bloub](https://bloub.vercel.app)
-- [Cuelume](https://cuelume.dev/)
-- [Amicro](https://amicro.vercel.app/)
-- [Devl](https://www.devl.dev)
-- [Interior](https://www.interior.dev)
-- [Pryzm Design](https://www.pryzm.design/)
-- [Pixel Perfect](https://github.com/vansh-nagar/Pixel-Perfect)
-- [Fluid Functionality](https://www.fluidfunctionalism.com)
-- [AI CSS](https://www.aicss.dev)
-- [Astryx Design](https://astryx.atmeta.com/)
+- [Radix UI](https://radix-ui.com/) — Free
+- [Radix Themes](https://radix-ui.com/themes) — Free
+- [Ark UI](https://ark-ui.com/) — Freemium
+- [Base UI](https://base-ui.com/) — Free
+- [React Aria](https://react-spectrum.adobe.com/react-aria/) — Free
+- [Headless UI](https://headlessui.com/) — Free
+- [Reach UI](https://github.com/reach/reach-ui) — Free · accessible React components (no longer maintained)
+- [Ariakit](https://ariakit.org/) — Free
+- [Park UI](https://github.com/chakra-ui/park-ui) — Free
+- [Reka UI](https://reka-ui.com/) — Free
+- [Zag](https://zagjs.com/) — Free
+- [Oruga UI](https://oruga-ui.com/) — Free
+- [Beautiful UI](https://www.beautifului.dev/) — Free · AI-native primitives
+- [shadcn/ui](https://ui.shadcn.com/) — Free
+- [ObsidianUI](https://obsidianui.dev) — Free · React + Tailwind CSS components
+- [Chakra UI](https://chakra-ui.com/) — Freemium
+- [Mantine](https://mantine.dev/) — Free
+- [Ant Design](https://ant.design/) — Free
+- [Material UI](https://mui.com/) — Freemium
+- [Next UI / Hero UI](https://nextui.org/) — Freemium
+- [PrimeReact](https://primereact.org/) — Freemium
+- [React Bootstrap](https://react-bootstrap.github.io/) — Free
+- [Blueprint UI](https://blueprintjs.com/) — Free
+- [Elastic UI](https://eui.elastic.co/) — Free
+- [Tamagui](https://tamagui.dev/) — Freemium
+- [KumoUI](https://kumo-ui.com/) — Free
+- [21st.dev](https://21st.dev/) — Freemium
+- [beUI](https://beui.dev/) — Freemium
+- [DaisyUI](https://daisyui.com/) — Freemium
+- [Flowbite](https://flowbite.com/) — Freemium
+- [React95](https://react95.io/) — Free
+- [Rebass](https://rebassjs.org/) — Free
+- [Theme UI](https://theme-ui.com/) — Free
+- [Semantic UI React](https://react.semantic-ui.com/) — Free
+- [Great UI](https://www.great-ui.com/) — Free
+- [Badtz UI](https://www.badtz-ui.com/) — Freemium
+- [Kokonut UI](https://kokonutui.com/) — Freemium
+- [Canvas UI](https://canvasui.dev/) — Free
+- [Oxbow UI](https://oxbowui.com/) — Free
+- [Coss UI](https://coss.com/ui) — Free
+- [Klarden UI](https://klarden.vercel.app) — Free
+- [Soralabs UI](https://ui.soralabs.io.vn) — Free
+- [Unlumen UI](https://ui.unlumen.com) — Freemium
+- [Iconiq UI](https://iconiqui.com) — Free
+- [Panel UI](https://panelui.dev) — Free
+- [Opensource UI](https://opensourceui.in) — Free
+- [UI Layouts](https://www.ui-layouts.com/) — Freemium · 60+ accessible React, Next.js, and Tailwind CSS components
+- [Salt](https://www.saltdesignsystem.com/) — Free · J.P. Morgan's open source design system
+- [Rsuite](https://rsuitejs.com/) — Free
+- [Grommet](https://v2.grommet.io/) — Free
+- [Evergreen](https://evergreen.segment.com/) — Free
+- [React Mosaic](https://nomcopter.github.io/react-mosaic/) — Free · tiling window manager for React
+- [Nexvyn UI](https://ui.nexvyn.dev) — Free · React component library (Next.js, TypeScript, Tailwind)
+- [Spell UI](https://spell.sh) — Free · sophisticated UI components for React + Tailwind
+- [Balsa UI](https://balsa-ui.com/) — Free · agent-native UI library
+- [Shadcn Blocks](https://shadcnblocks.com) — Freemium
+- [Shadcncraft](https://shadcncraft.com) — Freemium
+- [Shadcn Studio](https://shadcnstudio.com) — Freemium
+- [Watermelon UI](https://github.com/WatermelonCorp/watermelon-platform) — Free · open-source React components and blocks
+- [Spectrum HQ UI](https://ui.spectrumhq.in) — Free
+- [Rare UI](https://rareui.com) — Free
+- [Tailark](https://tailark.com) — Freemium
+- [Bencho](https://bencho.dev) — Freemium · interactive UI blocks, live playground
+- [Componentry](https://componentry.dev) — Free
+- [Trovecn](https://www.trovecn.dev/) — Free
+- [Trophy](https://ui.trophy.so) — Free
+- [Chand Hai Components](https://chanhdai.com/components) — Free
+- [Originkit](https://www.originkit.dev) — Free
+- [Blocks](https://blocks.so) — Free
+- [Stisla](https://stisla.dev/) — Free
+- [Aceternity UI](https://ui.aceternity.com/) — Freemium
+- [Magic UI](https://magicui.design/) — Freemium
+- [Animate UI](https://animate-ui.com/) — Free
+- [Motion-Primitives](https://motion-primitives.com/) — Freemium
+- [Motion](https://motion.dev) — Freemium · animation library for React/JS/Vue (prev Framer Motion)
+- [Hover.dev](https://www.hover.dev/) — Freemium
+- [MicroInteractions UI](https://www.microinteractionsui.com/) — Free
+- [Annnimate](https://annnimate.com/) — Freemium
+- [React Bits](https://reactbits.dev) — Freemium
+- [Evil Buttons](https://evilbuttons.com) — Free · animated shadcn/ui components with Motion
+- [Skiper UI](https://skiper-ui.com/) — Freemium
+- [Vengeance UI](https://www.vengenceui.com/) — Free
+- [useLayouts](https://uselayouts.com) — Free · free animated React components (Framer Motion + Tailwind)
+- [Cult UI](https://cult-ui.com) — Freemium · animated component library
+- [Animmaster Lib](https://animmasterlib.dev/) — Paid
+- [Transitions](https://transitions.dev) — Freemium
+- [Jakub Antalik](https://github.com/jakubantalik) — Free · animated React components suite
+- [MotionVibe Studio](https://www.motionvibe-studio.com/) — Freemium · browser motion editor
+- [Tegaki](https://gkurt.com/tegaki/) — Free · animated handwriting from any font
+- [AnimateIcons](https://animateicons.in/) — Free
+- [Animated Icons by gorkem-bwl](https://animated-icons.vercel.app) — Free
+- [Line MD](https://icon-sets.iconify.design/line-md/) — Free
+- [Iconimate](https://iconimate.app/) — Free
+- [LivelyIcons](https://livelyicons.com/) — Free
+- [CSSVG Icons](https://icon.cssvg.com/) — Free
+- [React UseAnimations](https://react.useanimations.com/) — Free
+- [Motion Icons](https://github.com/Garvit1000/motion-icons) — Free
+- [Morphicons](https://github.com/guillermolg00/morphicons) — Free · universal icon morphing with spring physics
+- [Evil Charts](https://evilcharts.com) — Free
+- [Dither Charts](https://www.tripwire.sh/dither-kit) — Free
+- [Number Flow](https://number-flow.barvian.me/) — Free · accessible animated number component for React
+- [Liveline](https://benji.org/liveline) — Free
+- [Mapcn](https://www.mapcn.dev/) — Free
+- [COBE](https://github.com/shuding/cobe) — Free · 5KB WebGL interactive globe
+- [Paper Shaders](https://shaders.paper.design/) — Free · zero-dependency shaders
+- [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) — Free · animated cloud and lightning background with a WGSL shader viewer
+- [PatternCraft](https://patterncraft.fun) — Free · CSS background patterns
+- [Fold Gradient](https://github.com/mattrothenberg/fold-gradient) — Free
+- [Super Visuals](https://www.figma.com/design/1RjQY50dy7t9SucZtAIb1p/Super-Visuals--Backgrounds-Library.) — Free · backgrounds library for Figma
+- [Blob Avatar](https://blobatar.dev) — Free
+- [Avatars by Outpace Studio](https://avatars.outpacestudios.com) — Free
+- [Oreo Avatars](https://oreo-design-avatar.vercel.app/) — Free
+- [Dot Matrix Loaders](https://dotmatrix.zzzzshawn.cloud/) — Free
+- [Boneyard](https://github.com/0xGF/boneyard) — Free · auto-generated skeleton loading framework
+- [Audio UI](https://www.audio-ui.dev/) — Free
+- [Soundcn](https://soundcn.xyz) — Free
+- [UI SFX](https://github.com/romainsimon/uisfx) — Free · semantic sound effects for interfaces
+- [Page Mascot](https://koboyo.com/page-mascot) — Free · React mascot that follows your cursor, blinks when poked, 52 characters
+- [assistant-ui](https://assistant-ui.com) — Freemium · React components for AI chat
+- [driver.js](https://driverjs.com) — Free · product tours and feature highlights
+- [Ink (React CLI)](https://term.ink/) — Free · React for command-line apps
+- [Element Plus](https://element-plus.org/) — Free
+- [Naive UI](https://www.naiveui.com/) — Free
+- [Semi Design](https://semi.design/) — Free
+- [Arco Design](https://arco.design/) — Free
+- [TDesign](https://tdesign.tencent.com/) — Free
+- [Vant](https://vant-ui.github.io/) — Free
+- [NutUI](https://nutui.jd.com/) — Free
+- [Ant Design Vue](https://antdv.com/) — Free
+- [iView / View Design](https://www.iviewui.com/) — Free
+- [WeUI](https://github.com/Tencent/weui) — Free
+- [Vux](https://vux.li/) — Free
+- [Fusion Design](https://fusion.design/) — Free
+- [Zent](https://zent.youzan.com/) — Free
+- [HiUI](https://xiaomi.github.io/hiui/) — Free
+- [Ant Design Mobile](https://mobile.ant.design/) — Free
+- [Varlet](https://varletjs.org/) — Free
+- [Vuetify](https://vuetifyjs.com/) — Freemium
+- [PrimeVue](https://primevue.org/) — Freemium
+- [Element UI](https://element.eleme.io/) — Free
+- [BootstrapVue](https://bootstrap-vue.org/) — Free
+- [Buefy](https://buefy.org/) — Free
+- [Konsta UI](https://konstaui.com/) — Free
+- [Quasar](https://quasar.dev/) — Free
+- [Gestalt (Pinterest)](https://gestalt.pinterest.systems/) — Free
+- [Paste (Twilio)](https://paste.twilio.design/) — Free
+- [Spectrum (Adobe)](https://spectrum.adobe.com/) — Free
+- [Fluent (Microsoft)](https://fluent2.microsoft.design/) — Free
+- [Polaris (Shopify)](https://polaris.shopify.com/) — Free
+- [Primer (GitHub)](https://primer.style/) — Free
+- [Pajamas (GitLab)](https://design.gitlab.com/) — Free
+- [Leafygreen (MongoDB)](https://www.mongodb.design/) — Free
+- [Carbon (IBM)](https://carbondesignsystem.com/) — Free
+- [Lightning (Salesforce)](https://lightningdesignsystem.com/) — Free
+- [Ring UI (JetBrains)](https://jetbrains.github.io/ring-ui/) — Free
+- [HIG (Autodesk)](https://github.com/Autodesk/hig) — Free · design system repo, no updates since 2024
+- [Onsen UI](https://onsen.io/) — Free
+- [NativeBase](https://nativebase.io/) — Freemium
+- [Gluestack UI](https://gluestack.io/) — Freemium
+- [Wix RN UI Lib](https://wix.github.io/react-native-ui-lib/) — Free
+- [Bulma](https://bulma.io/) — Free
+- [Semantic UI](https://semantic-ui.com/) — Free
+- [Toolcraft](https://toolcraft.sh/) — Free
+- [Bloub](https://bloub.vercel.app) — Free
+- [Cuelume](https://cuelume.dev/) — Free
+- [Amicro](https://amicro.vercel.app/) — Free
+- [Devl](https://www.devl.dev) — Free
+- [Interior](https://www.interior.dev) — Freemium
+- [Pryzm Design](https://www.pryzm.design/) — Freemium
+- [Pixel Perfect](https://github.com/vansh-nagar/Pixel-Perfect) — Free
+- [Fluid Functionality](https://www.fluidfunctionalism.com) — Free
+- [AI CSS](https://www.aicss.dev) — Freemium
+- [Astryx Design](https://astryx.atmeta.com/) — Free
 
 ## Design Systems
 
-- [AI for Business](https://www.dayos.com)
-- [Apple (España)](https://www.apple.com/macbook-neo)
-- [Apple](https://www.apple.com)
-- [Auros](https://auros.global)
-- [Calendly.com](https://calendly.com)
-- [Ciridae](https://www.ciridae.com)
-- [Duolingo](https://duolingo.com)
-- [General Intelligence Company](https://www.generalintelligencecompany.com)
-- [Home](https://www.newformcap.com)
-- [Lamborghini.com](https://lamborghini.com)
-- [Linear](https://linear.app)
-- [Mercury](https://mercury.com)
-- [Notion](https://notion.so)
-- [ORYZO AI](https://oryzo.ai)
-- [Pop Site](https://pop.site)
-- [Slash](https://www.slash.com)
-- [Slush](https://slush.app)
-- [Steep](https://steep.app)
-- [Superpower](https://superpower.com)
-- [Crafted by GC](https://dala.craftedbygc.com)
+- [AI for Business](https://www.dayos.com) — Free
+- [Apple (España)](https://www.apple.com/macbook-neo) — Free
+- [Apple](https://www.apple.com) — Free
+- [Auros](https://auros.global) — Free
+- [Calendly.com](https://calendly.com) — Free
+- [Ciridae](https://www.ciridae.com) — Free
+- [Duolingo](https://duolingo.com) — Free
+- [General Intelligence Company](https://www.generalintelligencecompany.com) — Free
+- [Home](https://www.newformcap.com) — Free
+- [Lamborghini.com](https://lamborghini.com) — Free
+- [Linear](https://linear.app) — Free
+- [Mercury](https://mercury.com) — Free
+- [Notion](https://notion.so) — Free
+- [ORYZO AI](https://oryzo.ai) — Free
+- [Pop Site](https://pop.site) — Free
+- [Slash](https://www.slash.com) — Free
+- [Slush](https://slush.app) — Free
+- [Steep](https://steep.app) — Free
+- [Superpower](https://superpower.com) — Free
+- [Crafted by GC](https://dala.craftedbygc.com) — Free
 
 ## Design Inspiration
 
-- [Awwwards](https://www.awwwards.com/)
-- [Mobbin](https://mobbin.com/)
-- [Land Book](https://land-book.com/)
-- [Godly](https://godly.design/)
-- [SiteInspire](https://siteinspire.com/)
-- [Curated Design](https://curated.design/)
-- [CollectUI](https://collectui.com)
-- [Landing Love](https://landing.love/)
-- [Recent Design](https://recent.design/)
-- [Noiced](https://noiced.com/)
-- [Seesaw](https://www.seesaw.website/)
-- [Frontier Dialogues](https://www.frontierdialogues.com/)
-- [60fps](https://60fps.design/)
-- [Indexed Graphics](https://indexed.graphics/)
-- [Uiinspoo](https://uiinspoo.com/)
-- [Webinspoo](https://webinspoo.com/)
-- [Refero](https://refero.design) — design inspiration gallery
-- [Lapa Ninja](https://www.lapa.ninja) — landing page gallery
-- [Httpster](https://httpster.net) — web design inspiration
-- [Designspiration](https://www.designspiration.com) — visual search
-- [The Index](https://theindex.website) — curated site gallery
-- [Pafolios](https://pafolios.com) — portfolio gallery
-- [Dark Design](https://www.dark.design) — dark mode design showcase
-- [Dark Mode Design](https://www.darkmodedesign.com) — dark UI inspiration
-- [H1 Gallery](https://h1gallery.com) — headline gallery
-- [Bento Grids](https://bentogrids.com) — bento layout gallery
-- [OGFolio](https://ogfolio.com) — portfolio OG images
-- [Savee](https://savee.it) — curated design collection
-- [Muzli](https://muz.li) — design inspiration feed
-- [Cosmos](https://www.cosmos.so) — design curation app
-- [Showcase](https://showcase.supply) — design showcase
-- [Minimal Gallery](https://minimal.gallery) — hand-picked web design inspiration
-- [Kage](https://kage.design) — UI inspiration mapped to prompts
-- [A1 Gallery](https://www.a1.gallery) — creative gallery
-- [Saaaspo](https://saaspo.com) — SaaS landing page gallery
-- [SearchSystem](https://www.searchsystem.co) — search UI gallery
-- [BP&O](https://bpando.org) — branding & packaging inspiration
-- [Landdding](https://landdding.com) — landing page inspiration
-- [Wonderlist](https://wonderlist.design) — premium Figma design references
-- [WeDoFlow](https://wedoflow.com) — 1300+ unique page references
-- [Navbar Gallery](https://navbar.gallery/)
-- [404s.design](https://www.404s.design/)
-- [Footer Design](https://footer.design/)
-- [Unsecton](https://www.unsection.com/)
-- [CTA Gallery](https://cta.gallery/)
-- [Component Gallery](https://component.gallery/)
-- [Deck Gallery](https://deck.gallery/)
-- [Screens Design](https://screensdesign.com/)
-- [AppShot Gallery](https://appshot.gallery) — mobile app screenshot inspiration
-- [GoodCart](https://goodcart.design) — ecommerce UI & UX inspiration
-- [Shoot](https://shoot.design) — app screenshot & icon inspiration
-- [PushKeen](https://pushkeen.ai) — push notification patterns from mobile apps
-- [ABTest Design](https://abtest.design) — A/B test design inspiration
-- [Morphin Inspirations](https://morphin.dev/inspirations) — UI inspiration from real products
-- [Shotreel](https://shotreel.app/) — turn screenshots into looping showcase videos
-- [DesignBookmark](https://designbookmark.com/) — directory of 2,000+ design tools and resources
-- [Appllama](https://appllama.io/) — screens and flows from top-grossing iOS apps
-- [Graphical](https://graphicalui.com/) — create visual themes and interfaces with coding agents
-- [Drawably](https://drawably.dev/) — hand-drawn UI controls
-- [Amicons](https://amicons.design/) — friendly icon library for creators and teams
-- [Are.na](https://are.na/)
-- [Posts.design](https://posts.design/)
-- [Logosystem](https://logosystem.co/)
-- [Visual Journal](https://visualjournal.it/)
-- [Brand Guidelines](https://brandguidelines.net/)
-- [The Brand Identity](https://the-brandidentity.com/)
-- [Fonts In Use](https://fontsinuse.com/)
-- [Iconly](https://iconly.design) — 900+ curated logos
-- [Font In Logo](https://fontinlogo.com) — typefaces behind the best logos
-- [LogoToUse](https://logotouse.com) — logo & identity references
-- [Fluid Shader](https://fluidshader.vercel.app/)
-- [Shader Gradient](https://shadergradient.co)
-- [Grainient](https://grainient.supply/)
-- [Shadowlab](https://shadowlab.mocarski.design/)
-- [Kinetics](https://kinetics.colorion.co/)
-- [Grids by Obys](https://grids.obys.agency/)
-- [Viscose Carousel](https://github.com/Yousuf-developer/Viscose-carousel)
-- [Colorflow](https://colorflow.ls.graphics)
-- [Design Spells](https://designspells.com) — micro-interactions, easter eggs, and design details that feel like magic
-- [Motionin](https://motionin.design) — motion & interaction inspiration
-- [Ramps Studio](https://ramps.studio)
-- [Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) — viral code-rendered videos with the prompts behind them
-- [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) — 59 ready-to-use film styles as prompts for Claude Code
-- [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) — 15 motion design styles, each from a single prompt
-- [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) — starter kit for animating hand-painted cartoons with p5.js
-- [Awesome Claude Videos](https://github.com/athemeroy/awesome-claude-5-5-videos) — source-linked video workflows, prompts and demos
-- [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — 54 copy-ready prompts for code-rendered video
-- [PDoom Video (mexicat)](https://github.com/mexicat/pdoom-video) — code-rendered music video source
-- [PDoom Video (JohnHeibel)](https://github.com/JohnHeibel/PDoomVideo) — source for a code-rendered music video
-- [NENE Video](https://nene.video/) — 60fps AI motion graphics studio in the browser: previews, local quick editor and read-only MCP storyboard tools are free, no sign-up; cloud renders need one-time credit packs ($9.90–$99)
-- [beUI Pro](https://pro.beui.dev/)
-- [Tweakcn](https://tweakcn.com/)
-- [Uiverse](https://uiverse.io/)
-- [Getlayers](https://getlayers.ai/)
-- [Smooth UI](https://smoothui.dev)
-- [Oedis UI](https://oedisui.pages.dev)
-- [Interface Craft](https://www.interfacecraft.dev/)
-- [Claude Directory](https://github.com/pulkitxm/claude-directory)
-- [DialKit](https://dialkit.dev/) — live controls to tune motion, layout and color in interfaces
-- [Pagy](https://pagy.co)
-- [Supaste](https://supaste.com)
-- [Frameblox](https://frameblox.com)
-- [Dock](https://dock.cool)
-- [Supahero](https://supahero.io)
-- [Contentcore](https://contentcore.xyz)
-- [Icoon](https://icoon.co)
-- [Mac App Supply](https://macapp.supply)
-- [Uncut](https://uncut.wtf)
-- [Jitter](https://jitter.video)
-- [Bruno](https://usebruno.com)
-- [SigNoz](https://signoz.io)
-- [Keycloak](https://keycloak.org)
-- [Appsmith](https://appsmith.com)
-- [Penpot](https://penpot.app)
-- [Gradient Buttons](https://gradientbuttons.colorion.co/)
-- [Text Effects](https://text-effects.colorion.co/)
-- [Parcelvoy](https://parcelvoy.com/)
-- [Kirki Templates](https://kirki.com/templates/)
-- [Shotbase](https://shotbase.com/)
-- [T&DON](https://www.tndon.id/look-learn)
-- [Kombai](https://kombai.com/)
-- [Design Engineer](https://designengineer.io/)
-- [The Shape of Design](https://shapeofdesignbook.com/chapters/00-introduction/)
-- [Why Craft Matters — Warp](https://www.youtube.com/watch?v=wxWwn7fw55A)
+- [Awwwards](https://www.awwwards.com/) — Freemium
+- [Mobbin](https://mobbin.com/) — Freemium
+- [Land Book](https://land-book.com/) — Freemium
+- [Godly](https://godly.design/) — Free
+- [SiteInspire](https://siteinspire.com/) — Free
+- [Curated Design](https://curated.design/) — Freemium
+- [CollectUI](https://collectui.com) — Free
+- [Landing Love](https://landing.love/) — Freemium
+- [Recent Design](https://recent.design/) — Free
+- [Noiced](https://noiced.com/) — Free
+- [Seesaw](https://www.seesaw.website/) — Free
+- [Frontier Dialogues](https://www.frontierdialogues.com/) — Free
+- [60fps](https://60fps.design/) — Freemium
+- [Indexed Graphics](https://indexed.graphics/) — Free
+- [Uiinspoo](https://uiinspoo.com/) — Free
+- [Webinspoo](https://webinspoo.com/) — Freemium
+- [Refero](https://refero.design) — Freemium · design inspiration gallery
+- [Lapa Ninja](https://www.lapa.ninja) — Free · landing page gallery
+- [Httpster](https://httpster.net) — Free · web design inspiration
+- [Designspiration](https://www.designspiration.com) — Freemium · visual search
+- [The Index](https://theindex.website) — Free · curated site gallery
+- [Pafolios](https://pafolios.com) — Free · portfolio gallery
+- [Dark Design](https://www.dark.design) — Free · dark mode design showcase
+- [Dark Mode Design](https://www.darkmodedesign.com) — Free · dark UI inspiration
+- [H1 Gallery](https://h1gallery.com) — Free · headline gallery
+- [Bento Grids](https://bentogrids.com) — Free · bento layout gallery
+- [OGFolio](https://ogfolio.com) — Free · portfolio OG images
+- [Savee](https://savee.it) — Freemium · curated design collection
+- [Muzli](https://muz.li) — Freemium · design inspiration feed
+- [Cosmos](https://www.cosmos.so) — Freemium · design curation app
+- [Showcase](https://showcase.supply) — Free · design showcase
+- [Minimal Gallery](https://minimal.gallery) — Free · hand-picked web design inspiration
+- [Kage](https://kage.design) — Free · UI inspiration mapped to prompts
+- [A1 Gallery](https://www.a1.gallery) — Freemium · creative gallery
+- [Saaaspo](https://saaspo.com) — Freemium · SaaS landing page gallery
+- [SearchSystem](https://www.searchsystem.co) — Free · search UI gallery
+- [BP&O](https://bpando.org) — Freemium · branding & packaging inspiration
+- [Landdding](https://landdding.com) — Freemium · landing page inspiration
+- [Wonderlist](https://wonderlist.design) — Paid · premium Figma design references
+- [WeDoFlow](https://wedoflow.com) — Freemium · 1300+ unique page references
+- [Navbar Gallery](https://navbar.gallery/) — Free
+- [404s.design](https://www.404s.design/) — Free
+- [Footer Design](https://footer.design/) — Free
+- [Unsecton](https://www.unsection.com/) — Freemium
+- [CTA Gallery](https://cta.gallery/) — Free
+- [Component Gallery](https://component.gallery/) — Free
+- [Deck Gallery](https://deck.gallery/) — Freemium
+- [Screens Design](https://screensdesign.com/) — Freemium
+- [AppShot Gallery](https://appshot.gallery) — Free · mobile app screenshot inspiration
+- [GoodCart](https://goodcart.design) — Free · ecommerce UI & UX inspiration
+- [Shoot](https://shoot.design) — Free · app screenshot & icon inspiration
+- [PushKeen](https://pushkeen.ai) — Free · push notification patterns from mobile apps
+- [ABTest Design](https://abtest.design) — Free · A/B test design inspiration
+- [Morphin Inspirations](https://morphin.dev/inspirations) — Freemium · UI inspiration from real products
+- [Shotreel](https://shotreel.app/) — Freemium · turn screenshots into looping showcase videos
+- [DesignBookmark](https://designbookmark.com/) — Freemium · directory of 2,000+ design tools and resources
+- [Appllama](https://appllama.io/) — Freemium · screens and flows from top-grossing iOS apps
+- [Graphical](https://graphicalui.com/) — Paid · create visual themes and interfaces with coding agents
+- [Drawably](https://drawably.dev/) — Free · hand-drawn UI controls
+- [Amicons](https://amicons.design/) — Freemium · friendly icon library for creators and teams
+- [Are.na](https://are.na/) — Freemium
+- [Posts.design](https://posts.design/) — Freemium
+- [Logosystem](https://logosystem.co/) — Free
+- [Visual Journal](https://visualjournal.it/) — Free
+- [Brand Guidelines](https://brandguidelines.net/) — Freemium
+- [The Brand Identity](https://the-brandidentity.com/) — Free
+- [Fonts In Use](https://fontsinuse.com/) — Free
+- [Iconly](https://iconly.design) — Freemium · 900+ curated logos
+- [Font In Logo](https://fontinlogo.com) — Freemium · typefaces behind the best logos
+- [LogoToUse](https://logotouse.com) — Freemium · logo & identity references
+- [Fluid Shader](https://fluidshader.vercel.app/) — Free
+- [Shader Gradient](https://shadergradient.co) — Free
+- [Grainient](https://grainient.supply/) — Freemium
+- [Shadowlab](https://shadowlab.mocarski.design/) — Free
+- [Kinetics](https://kinetics.colorion.co/) — Free
+- [Grids by Obys](https://grids.obys.agency/) — Free
+- [Viscose Carousel](https://github.com/Yousuf-developer/Viscose-carousel) — Free
+- [Colorflow](https://colorflow.ls.graphics) — Free
+- [Design Spells](https://designspells.com) — Free · micro-interactions, easter eggs, and design details that feel like magic
+- [Motionin](https://motionin.design) — Freemium · motion & interaction inspiration
+- [Ramps Studio](https://ramps.studio) — Free
+- [Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) — Free · viral code-rendered videos with the prompts behind them
+- [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) — Free · 59 ready-to-use film styles as prompts for Claude Code
+- [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) — Free · 15 motion design styles, each from a single prompt
+- [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) — Free · starter kit for animating hand-painted cartoons with p5.js
+- [Awesome Claude Videos](https://github.com/athemeroy/awesome-claude-5-5-videos) — Free · source-linked video workflows, prompts and demos
+- [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — Free · 54 copy-ready prompts for code-rendered video
+- [PDoom Video (mexicat)](https://github.com/mexicat/pdoom-video) — Free · code-rendered music video source
+- [PDoom Video (JohnHeibel)](https://github.com/JohnHeibel/PDoomVideo) — Free · source for a code-rendered music video
+- [NENE Video](https://nene.video/) — Freemium · 60fps AI motion graphics studio in the browser: previews, local quick editor and read-only MCP storyboard tools are free, no sign-up; cloud renders need one-time credit packs ($9.90–$99)
+- [beUI Pro](https://pro.beui.dev/) — Paid
+- [Tweakcn](https://tweakcn.com/) — Freemium
+- [Uiverse](https://uiverse.io/) — Free
+- [Getlayers](https://getlayers.ai/) — Freemium
+- [Smooth UI](https://smoothui.dev) — Free
+- [Oedis UI](https://oedisui.pages.dev) — Free
+- [Interface Craft](https://www.interfacecraft.dev/) — Paid
+- [Claude Directory](https://github.com/pulkitxm/claude-directory) — Free
+- [DialKit](https://dialkit.dev/) — Free · live controls to tune motion, layout and color in interfaces
+- [Pagy](https://pagy.co) — Pricing unverified · website builder in private beta. Template previews are public
+- [Supaste](https://supaste.com) — Paid
+- [Frameblox](https://frameblox.com) — Paid
+- [Dock](https://dock.cool) — Paid
+- [Supahero](https://supahero.io) — Free
+- [Contentcore](https://contentcore.xyz) — Paid
+- [Icoon](https://icoon.co) — Freemium
+- [Mac App Supply](https://macapp.supply) — Free
+- [Uncut](https://uncut.wtf) — Free
+- [Jitter](https://jitter.video) — Freemium
+- [Bruno](https://usebruno.com) — Freemium
+- [SigNoz](https://signoz.io) — Freemium
+- [Keycloak](https://keycloak.org) — Free
+- [Appsmith](https://appsmith.com) — Freemium
+- [Penpot](https://penpot.app) — Freemium
+- [Gradient Buttons](https://gradientbuttons.colorion.co/) — Free
+- [Text Effects](https://text-effects.colorion.co/) — Free
+- [Parcelvoy](https://parcelvoy.com/) — Free
+- [Kirki Templates](https://kirki.com/templates/) — Freemium
+- [Shotbase](https://shotbase.com/) — Freemium
+- [T&DON](https://www.tndon.id/look-learn) — Free
+- [Kombai](https://kombai.com/) — Freemium
+- [Design Engineer](https://designengineer.io/) — Free
+- [The Shape of Design](https://shapeofdesignbook.com/chapters/00-introduction/) — Free
+- [Why Craft Matters — Warp](https://www.youtube.com/watch?v=wxWwn7fw55A) — Free
 
 ## Developer Tools
 
-- [tints.dev](https://tints.dev)
-- [Poline](https://meodai.github.io/poline/)
-- [Palettes (vis4)](https://www.vis4.net/palettes/)
-- [Lutgen](https://lut.sh/app)
-- [Colour Contrast Checker](https://colourcontrast.cc)
-- [vibeprompts.dev](https://vibeprompts.dev/)
-- [Hue](https://hue.tools) — color toolbox: mix, convert, contrast
-- [Happy Hues](https://www.happyhues.co) — curated color palettes
-- [Huemint](https://huemint.com) — AI color palette generator
-- [Pigment](https://pigment.shapefactory.co) — color palette generator
-- [Gradient](https://gradient.shapefactory.co) — gradient generator
-- [Feralui Gradients](https://feralui.dev/gradients) — mesh, grainy and animated gradient generator
-- [RampenSau](https://meodai.github.io/rampensau) — color ramps
-- [Khroma](https://www.khroma.co) — AI color combos from your tastes
-- [Muzli Colors](https://colors.muz.li) — palette explorer
-- [BGJar](https://bgjar.com) — free SVG background generator
-- [Randoma11y](https://randoma11y.com) — accessible random colors
-- [PaletteMaker](https://palettemaker.com/app) — palette builder
-- [UI Colors](https://uicolors.app/create) — Tailwind palette generator
-- [Fffuel](https://fffuel.co) — SVG generators & color tools
-- [Haikei](https://haikei.app) — generative SVG shapes/backgrounds
-- [Realtime Colors](https://www.realtimecolors.com) — preview palettes on live UI
-- [Super Color Palette](https://supercolorpalette.com) — curated palettes
-- [Charco Design](https://www.charco.design/grads-v2) — gradient collections
-- [Hexful](https://hexful.com) — color conversion tools
-- [Backgrounds Supply](https://www.backgrounds.supply) — background collections
-- [Web Gradients](https://webgradients.com) — 180 gradient presets
-- [MakeToKnow Color Picker](https://maketoknow.com/color-picker-from-image/) — free browser color picker for photos and screenshots, copies HEX, RGB and CSS values, no account
-- [Cubic Bezier](https://cubic-bezier.com)
-- [Bezier Easing Editor](https://gre.github.io/bezier-easing-editor/)
-- [easings.co](https://easings.co)
-- [MOJS Curve Editor](https://github.com/mojs/mojs-curve-editor)
-- [Devicon](https://devicon.dev)
-- [ShapeShifter](https://shapeshifter.design)
-- [Mapshaper](https://mapshaper.org)
-- [Lucide](https://lucide.dev) — open-source icon set
-- [Phosphor Icons](https://phosphoricons.com) — flexible icon family
-- [Tabler Icons](https://tabler.io/icons) — 5000+ MIT icons
-- [Remix Icons](https://remixicon.com) — open-source icon set
-- [Box Icons](https://boxicons.com) — 1500+ MIT icons
-- [CSS GG](https://css.gg) — pure CSS icon set
-- [Iconoir](https://iconoir.com) — free open-source icons
-- [Bootstrap Icons](https://icons.getbootstrap.com) — official Bootstrap icons
-- [Line Icons](https://lineicons.com) — line-style icons
-- [Iconmonstr](https://iconmonstr.com) — free icons
-- [SVG Repo](https://www.svgrepo.com) — 500K+ SVG vectors
-- [Svgl](https://svgl.app) — SVG logos
-- [MingCute Icons](https://www.mingcute.com) — 3000+ icons
-- [3dicons](https://3dicons.co) — 3D icon library
-- [HugeIcons](https://hugeicons.com) — icon library
-- [OpenMoji](https://openmoji.org) — open-source emoji
-- [Flaticon](https://www.flaticon.com) — 10M+ icons
-- [Icons8](https://icons8.com/icons) — icon collection
-- [Nucleo](https://nucleoapp.com) — icon manager
-- [Streamline](https://home.streamlinehq.com) — icon & illustration system
-- [UseAnimations](https://useanimations.com) — animated icons
-- [React Symbols](https://react-symbols.vercel.app) — React icons
-- [Pixel Art Icons](https://pixelarticons.com) — pixel icons
-- [Open Screenshot Generator](https://www.openscrgen.app/)
-- [Vuegg](https://vuegg.github.io)
-- [Mockup World](https://www.mockupworld.co) — free mockups
-- [Placeit](https://placeit.net) — mockup generator
-- [LS Graphics](https://www.ls.graphics) — mockups & UI assets
-- [Good Mockups](https://goodmockups.com) — free mockups
-- [Fockups](https://fockups.com) — free mockup collections
-- [Mockup Zone](https://www.mockup.zone) — free mockups
-- [Mockuuups Studio](https://mockuuups.studio) — mockup generator
-- [Mockup Cloud](https://www.mockupcloud.com) — high-quality free mockups
-- [Unblast](https://unblast.com/mockups) — free design resources
-- [Minimal Mockups](https://www.minimalmockups.com) — clean mockups
-- [Mockup Maison](https://mockup.maison) — mockup packs
-- [Mockup Online](https://mockup-online.wannathis.one) — instant mockups
-- [MockupApp](https://mockupapp.ls.graphics/banner/latest-free-mockups) — banner mockups
-- [Orbyt Studio](https://orbyt.studio) — 3D mockups & assets
-- [Ply](https://www.ply.supply) — free mockups
-- [Colortime](https://colortime.shop) — mockup & asset packs
-- [Fonttrio](https://www.fonttrio.xyz/)
-- [Google Fonts](https://fonts.google.com) — free font library
-- [Fontshare](https://www.fontshare.com) — free fonts by ITF
-- [Fontsource](https://fontsource.org) — self-host open-source fonts
-- [The League of Moveable Type](https://www.theleagueofmoveabletype.com) — open-source fonts
-- [Velvetyne](https://velvetyne.fr) — free fonts foundry
-- [Open Foundry](https://open-foundry.com/fonts) — open-source type
-- [type.lol](https://type.lol) — free fonts
-- [Fontfabric](https://www.fontfabric.com) — free & premium type foundry
-- [Pangram Pangram](https://pangrampangram.com) — type foundry
-- [Fontesk](https://fontesk.com) — free fonts
-- [Free Typography](https://freetypography.com) — free type resources
-- [Font Brief](https://www.fontbrief.com/home) — type inspiration
-- [Abstract Fonts](https://www.abstractfonts.com) — free fonts
-- [Fontspace](https://www.fontspace.com) — free fonts
-- [Fonts Ninja](https://fonts.ninja) — font identifier & manager
-- [Pixel Buddha](https://pixelbuddha.net/fonts) — free fonts & resources
-- [Future Fonts](https://www.futurefonts.com/fonts) — font store
-- [Ohno Type](https://ohnotype.co) — type foundry
-- [Superior Type](https://www.superiortype.com) — type foundry
-- [Beautiful Webtype](https://www.beautifulwebtype.com) — web font showcase
-- [Blush](https://blush.design) — illustration generator
-- [Storyset](https://storyset.com) — free illustrations
-- [ManyPixels](https://www.manypixels.co/gallery) — free illustrations
-- [IRA Design](https://iradesign.io/gallery/illustrations) — illustrated components
-- [Open Doodles](https://www.opendoodles.com) — free sketchy illustrations
-- [Pixel True](https://www.pixeltrue.com/packs) — illustration packs
-- [Fresh Folk](https://fresh-folk.com) — free illustrated characters
-- [Shapefest](https://www.shapefest.com) — 3D illustration library
-- [Characterz](https://characterz.design) — character illustrations
-- [Free Illustrations](https://freeillustrations.xyz) — curated free illustrations
-- [Illlustrations](https://illlustrations.co) — open-source illustrations
-- [Getillustrations](https://www.getillustrations.com) — illustration library
-- [Notioly](https://notioly.com) — Notion-style 3D illustrations
-- [Open Stickers](https://openstickers.craftwork.design) — free stickers
-- [Handz](https://www.handz.design) — hand illustrations
-- [Durves](https://www.durves.com) — 3D shapes
-- [Doodle Ipsum](https://doodleipsum.com) — doodle placeholder generator
-- [Userpics](https://userpics.craftwork.design) — avatar illustrations
-- [3D Icons](https://www.3dicons.com) — 3D icon/illustration library
-- [Humans 3.0](https://humans.wannathis.one) — 3D human illustrations
-- [DesEngs](https://desengs.com/) — resources for design engineers: inspiration, minimal sites, designers to follow
-- [Design Engineer Tools](https://designengineer.tools/) — directory of design engineering tools (20+ categories)
-- [Modulify](https://modulify.ai/templates) — 100+ website templates
-- [SkillsMP](https://skillsmp.com/) — marketplace for Claude, Codex, and agent skills
-- [GitHub Skills Search](https://github.com/search?q=skills&type=repositories) — discover relevant agent skills repositories
-- [GitHub Trending Developers](https://github.com/trending/developers) — discover trending developer tools and creators
-- [Shots](https://www.shots.so) — design mockup tool
-- [Rotato](https://rotato.app) — 3D mockup generator
-- [Animo](https://animos.app) — motion/animation tool
-- [Ditther](https://www.ditther.com) — dithering tool
-- [Asciinator](https://asciinator.app) — image to ASCII art
-- [ASC11](https://asc11.com) — ASCII art generator
-- [Dot Shader](https://iamnoman.com/dot) — dot pattern shader
-- [Gradientool](https://www.gradientool.com) — gradient presets
-- [Photogradient](https://photogradient.com) — photo gradient tool
-- [Grainrad](https://grainrad.com) — grain gradient generator
-- [Symbl](https://symbl.space) — minimal symbols
-- [UIFonts](https://www.uifonts.app) — UI font pairing tool
-- [Postspark](https://postspark.app) — social media design
-- [Zoxilsi Studio](https://studio.zoxilsi.cc) — browser design studio
-- [UIAble](https://uiable.com) — complete shadcn design system
-- [MicroKit UI](https://microkit.co) — copy-paste React and CSS micro-interactions
-- [Liquid Glass](https://glass.samasante.com) — live DOM refraction components
-- [Circle Loaders](https://circleloaders.dominikakissi.com) — monochrome agent-status animations
-- [Anime.js](https://animejs.com) — JavaScript animation engine
-- [Get ArtCraft](https://getartcraft.com/apps) — open-source creative apps
-- [Pic2SVG](https://pic2svg.com) — image to SVG converter (raster to vector)
-- [SpokesX Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — browser 9:16, 1:1 and 16:9 social video UI safe-zone previewer
-- [PixelArtHive](https://pixelarthive.com/) — convert images to pixel art and upscale sprites without blurring edges
-- [Prism](https://thamaraiselvans2005.github.io/prism/) — check how translated checkout labels fit at different widths and text sizes
-- [Refero Styles](https://styles.refero.design) — DESIGN.md examples for AI agents
-- [TypeUI](https://typeui.sh) — open-source CLI to generate/manage DESIGN.md & SKILL.md for AI coding
-- [designmd.supply](https://designmd.supply) — turn any public domain into an AI-ready DESIGN.md
-- [Neuform](https://neuform.ai) — AI landing page builder with remix templates
-- [DesignMD](https://designmd.me) — generate DESIGN.md files with AI
-- [getdesign.md](https://getdesign.md) — DESIGN.md collection for AI coding agents
-- [Niblet](https://niblet.pymodel.com/) — UI design references for AI coding agents
-- [DESIGNmd](https://designmd.ai) — design systems as Markdown for AI coding
-- [Impeccable](https://impeccable.style/) — design vocabulary and anti-slop frontend skill for agents
-- [Three.js Skills](https://github.com/cloudai-x/threejs-skills) — Three.js knowledge base skills for AI coding agents
-- [Higgsfield](https://higgsfield.ai/) — AI image and video generation suite with MCP
-- [Brag](https://github.com/latent-spaces/brag) — open-source product demo video generator
-- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Blender integration for Claude and MCP clients
-- [Seele AI](https://www.seeles.ai/) — generate 3D game props from text or reference images
-- [OpenAI Dots](https://openai.com/index/introducing-dots/) — Astra 6 visual workflow for presentations and 3D creation
-- [Orkas](https://orkas.ai/) — desktop workspace with specialist AI agents for interface design and video production
-- [InkRoom Image MCP](https://inkroom.ai/en/solutions/mcp-server) — generate and edit images via MCP with an InkRoom account, token and paid credits
-- [Kite (kite.new)](https://kite.new) — agent-first design tool: AI agents connect via hosted MCP and draw editable layers on the same canvas the team edits
-- [openmotion.design](https://openmotion.design/)
-- [Gooey (Jakub Antalik)](https://gooey.jakubantalik.com/)
-- [Kitbitz](https://kitbitz.art/)
-- [Renotch](https://github.com/yosaiy/renotch)
-- [Animations.dev](https://animations.dev) — animation tutorials & components
-- [Easing.dev](https://www.easing.dev) — easing curve presets & generators
-- [UI Land](https://ui.land) — animation library & playground
-- [Fancy Components](https://www.fancycomponents.dev) — animation components
-- [Interfaces.dev](https://interfaces.dev) — animated UI components
-- [cmdk](https://github.com/dip/cmdk) — fast command palette (React)
-- [Morphrig](https://morphrig.dev) — morphing/motion playground
-- [UI Playbook](https://uiplaybook.dev) — UI patterns & interactions
-- [UI Camera](https://ui.camera) — UI animation reference capture
-- [CRD UI](https://crd-ui.juanda.co/) — component library
-- [DesignEng Club](https://designeng.club/) — design engineering community
+- [tints.dev](https://tints.dev) — Free
+- [Poline](https://meodai.github.io/poline/) — Free
+- [Palettes (vis4)](https://www.vis4.net/palettes/) — Free
+- [Lutgen](https://lut.sh/app) — Free
+- [Colour Contrast Checker](https://colourcontrast.cc) — Free
+- [vibeprompts.dev](https://vibeprompts.dev/) — Free
+- [Hue](https://hue.tools) — Free · color toolbox: mix, convert, contrast
+- [Happy Hues](https://www.happyhues.co) — Free · curated color palettes
+- [Huemint](https://huemint.com) — Free · AI color palette generator
+- [Pigment](https://pigment.shapefactory.co) — Free · color palette generator
+- [Gradient](https://gradient.shapefactory.co) — Free · gradient generator
+- [Feralui Gradients](https://feralui.dev/gradients) — Free · mesh, grainy and animated gradient generator
+- [RampenSau](https://meodai.github.io/rampensau) — Free · color ramps
+- [Khroma](https://www.khroma.co) — Free · AI color combos from your tastes
+- [Muzli Colors](https://colors.muz.li) — Free · palette explorer
+- [BGJar](https://bgjar.com) — Free · free SVG background generator
+- [Randoma11y](https://randoma11y.com) — Free · accessible random colors
+- [PaletteMaker](https://palettemaker.com/app) — Free · palette builder
+- [UI Colors](https://uicolors.app/create) — Freemium · Tailwind palette generator
+- [Fffuel](https://fffuel.co) — Free · SVG generators & color tools
+- [Haikei](https://haikei.app) — Free · generative SVG shapes/backgrounds
+- [Realtime Colors](https://www.realtimecolors.com) — Free · preview palettes on live UI
+- [Super Color Palette](https://supercolorpalette.com) — Free · curated palettes
+- [Charco Design](https://dribbble.com/shots/17398500-Grads-V2-0-Free-gradients) — Free · creator's gradient preview. The original download is offline
+- [Hexful](https://hexful.com) — Free · color conversion tools
+- [Backgrounds Supply](https://www.backgrounds.supply) — Freemium · background collections
+- [Web Gradients](https://webgradients.com) — Free · 180 gradient presets
+- [MakeToKnow Color Picker](https://maketoknow.com/color-picker-from-image/) — Free · free browser color picker for photos and screenshots, copies HEX, RGB and CSS values, no account
+- [Cubic Bezier](https://cubic-bezier.com) — Free
+- [Bezier Easing Editor](https://gre.github.io/bezier-easing-editor/) — Free
+- [easings.co](https://easings.co) — Free
+- [MOJS Curve Editor](https://github.com/mojs/mojs-curve-editor) — Free
+- [Devicon](https://devicon.dev) — Free
+- [ShapeShifter](https://shapeshifter.design) — Free
+- [Mapshaper](https://mapshaper.org) — Free
+- [Lucide](https://lucide.dev) — Free · open-source icon set
+- [Phosphor Icons](https://phosphoricons.com) — Free · flexible icon family
+- [Tabler Icons](https://tabler.io/icons) — Free · 5000+ MIT icons
+- [Remix Icons](https://remixicon.com) — Free · open-source icon set
+- [Box Icons](https://boxicons.com) — Freemium · 1500+ MIT icons
+- [CSS GG](https://css.gg) — Free · pure CSS icon set
+- [Iconoir](https://iconoir.com) — Free · free open-source icons
+- [Bootstrap Icons](https://icons.getbootstrap.com) — Free · official Bootstrap icons
+- [Line Icons](https://lineicons.com) — Freemium · line-style icons
+- [Iconmonstr](https://iconmonstr.com) — Free · free icons
+- [SVG Repo](https://www.svgrepo.com) — Free · 500K+ SVG vectors
+- [Svgl](https://svgl.app) — Free · SVG logos
+- [MingCute Icons](https://www.mingcute.com) — Freemium · 3000+ icons
+- [3dicons](https://3dicons.co) — Freemium · 3D icon library
+- [HugeIcons](https://hugeicons.com) — Freemium · icon library
+- [OpenMoji](https://openmoji.org) — Free · open-source emoji
+- [Flaticon](https://www.flaticon.com) — Freemium · 10M+ icons
+- [Icons8](https://icons8.com/icons) — Freemium · icon collection
+- [Nucleo](https://nucleoapp.com) — Freemium · icon manager
+- [Streamline](https://home.streamlinehq.com) — Freemium · icon & illustration system
+- [UseAnimations](https://useanimations.com) — Free · animated icons
+- [React Symbols](https://react-symbols.vercel.app) — Free · React icons
+- [Pixel Art Icons](https://pixelarticons.com) — Freemium · pixel icons
+- [Open Screenshot Generator](https://www.openscrgen.app/) — Free
+- [Vuegg](https://vuegg.github.io) — Free
+- [Mockup World](https://www.mockupworld.co) — Free · free mockups
+- [Placeit](https://placeit.net) — Freemium · mockup generator
+- [LS Graphics](https://www.ls.graphics) — Freemium · mockups & UI assets
+- [Good Mockups](https://goodmockups.com) — Free · free mockups
+- [Fockups](https://fockups.com) — Paid · mockup packs featuring worn and damaged settings
+- [Mockup Zone](https://www.mockup.zone) — Freemium · free mockups
+- [Mockuuups Studio](https://mockuuups.studio) — Freemium · mockup generator
+- [Mockup Cloud](https://www.mockupcloud.com) — Freemium · high-quality free mockups
+- [Unblast](https://unblast.com/mockups) — Free · free design resources
+- [Minimal Mockups](https://www.minimalmockups.com) — Free · clean mockups
+- [Mockup Maison](https://mockup.maison) — Freemium · mockup packs
+- [Mockup Online](https://mockup-online.wannathis.one) — Freemium · instant mockups
+- [MockupApp](https://mockupapp.ls.graphics/banner/latest-free-mockups) — Freemium · banner mockups
+- [Orbyt Studio](https://orbyt.studio) — Paid · 3D mockups & assets
+- [Ply](https://www.ply.supply) — Freemium · free mockups
+- [Colortime](https://colortime.shop) — Freemium · mockup & asset packs
+- [Fonttrio](https://www.fonttrio.xyz/) — Free
+- [Google Fonts](https://fonts.google.com) — Free · free font library
+- [Fontshare](https://www.fontshare.com) — Free · free fonts by ITF
+- [Fontsource](https://fontsource.org) — Free · self-host open-source fonts
+- [The League of Moveable Type](https://www.theleagueofmoveabletype.com) — Free · open-source fonts
+- [Velvetyne](https://velvetyne.fr) — Free · free fonts foundry
+- [Open Foundry](https://open-foundry.com/fonts) — Free · open-source type
+- [type.lol](https://type.lol) — Freemium · type foundry directory with free search limits and a Pro upgrade
+- [Fontfabric](https://www.fontfabric.com) — Freemium · free & premium type foundry
+- [Pangram Pangram](https://pangrampangram.com) — Paid · type foundry
+- [Fontesk](https://fontesk.com) — Free · free fonts
+- [Free Typography](https://freetypography.com) — Free · free type resources
+- [Font Brief](https://www.fontbrief.com/home) — Free · type inspiration
+- [Abstract Fonts](https://www.abstractfonts.com) — Free · free fonts
+- [Fontspace](https://www.fontspace.com) — Freemium · free fonts
+- [Fonts Ninja](https://fonts.ninja) — Freemium · font identifier & manager
+- [Pixel Buddha](https://pixelbuddha.net/fonts) — Freemium · free fonts & resources
+- [Future Fonts](https://www.futurefonts.com/fonts) — Paid · font store
+- [Ohno Type](https://ohnotype.co) — Paid · type foundry
+- [Superior Type](https://www.superiortype.com) — Paid · type foundry
+- [Beautiful Webtype](https://www.beautifulwebtype.com) — Free · web font showcase
+- [Fontsona](https://fontsona.ai) — Free · copy open-source font pairings without an account. A free account connects your fonts to AI tools
+- [Blush](https://blush.design) — Freemium · illustration generator
+- [Storyset](https://storyset.com) — Freemium · free illustrations
+- [ManyPixels](https://www.manypixels.co/gallery) — Free · free illustrations
+- [IRA Design](https://iradesign.io/gallery/illustrations) — Free · illustrated components
+- [Open Doodles](https://www.opendoodles.com) — Free · free sketchy illustrations
+- [Pixel True](https://www.pixeltrue.com/packs) — Freemium · illustration packs
+- [Fresh Folk](https://fresh-folk.com) — Free · free illustrated characters
+- [Shapefest](https://www.shapefest.com) — Freemium · 3D illustration library
+- [Characterz](https://characterz.design) — Freemium · character illustrations
+- [Free Illustrations](https://freeillustrations.xyz) — Free · curated free illustrations
+- [Illlustrations](https://illlustrations.co) — Freemium · open-source illustrations
+- [Getillustrations](https://www.getillustrations.com) — Freemium · illustration library
+- [Notioly](https://notioly.com) — Paid · Notion-style 3D illustrations
+- [Open Stickers](https://openstickers.craftwork.design) — Free · free stickers
+- [Handz](https://www.handz.design) — Freemium · hand illustrations
+- [Durves](https://www.durves.com) — Free · 3D shapes
+- [Doodle Ipsum](https://doodleipsum.com) — Free · doodle placeholder generator
+- [Userpics](https://userpics.craftwork.design) — Free · avatar illustrations
+- [3D Icons](https://www.3dicons.com) — Freemium · 3D icon/illustration library
+- [Humans 3.0](https://humans.wannathis.one) — Paid · 3D human illustrations
+- [DesEngs](https://desengs.com/) — Free · resources for design engineers: inspiration, minimal sites, designers to follow
+- [Design Engineer Tools](https://designengineer.tools/) — Free · directory of design engineering tools (20+ categories)
+- [Modulify](https://modulify.ai/templates) — Free · 100+ website templates
+- [SkillsMP](https://skillsmp.com/) — Freemium · marketplace for Claude, Codex, and agent skills
+- [GitHub Skills Search](https://github.com/search?q=skills&type=repositories) — Free · discover relevant agent skills repositories
+- [GitHub Trending Developers](https://github.com/trending/developers) — Free · discover trending developer tools and creators
+- [Shots](https://www.shots.so) — Free · design mockup tool
+- [Rotato](https://rotato.app) — Freemium · 3D mockup generator
+- [Animo](https://animos.app) — Freemium · motion/animation tool
+- [Ditther](https://www.ditther.com) — Freemium · dithering tool
+- [Asciinator](https://asciinator.app) — Free · image to ASCII art
+- [ASC11](https://asc11.com) — Freemium · ASCII art generator
+- [Dot Shader](https://iamnoman.com/dot) — Free · dot pattern shader
+- [Gradientool](https://www.gradientool.com) — Free · gradient presets
+- [Photogradient](https://photogradient.com) — Free · photo gradient tool
+- [Grainrad](https://grainrad.com) — Free · grain gradient generator
+- [Symbl](https://symbl.space) — Freemium · minimal symbols
+- [UIFonts](https://www.uifonts.app) — Free · UI font pairing tool
+- [Postspark](https://postspark.app) — Freemium · social media design
+- [Zoxilsi Studio](https://studio.zoxilsi.cc) — Free · browser design studio
+- [UIAble](https://uiable.com) — Freemium · complete shadcn design system
+- [MicroKit UI](https://microkit.co) — Free · copy-paste React and CSS micro-interactions
+- [Liquid Glass](https://glass.samasante.com) — Free · live DOM refraction components
+- [Circle Loaders](https://circleloaders.dominikakissi.com) — Free · monochrome agent-status animations
+- [Anime.js](https://animejs.com) — Free · JavaScript animation engine
+- [Get ArtCraft](https://getartcraft.com/apps) — Free · open-source creative apps
+- [Pic2SVG](https://pic2svg.com) — Freemium · image to SVG converter (raster to vector)
+- [SpokesX Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — Free · browser 9:16, 1:1 and 16:9 social video UI safe-zone previewer
+- [PixelArtHive](https://pixelarthive.com/) — Free · convert images to pixel art and upscale sprites without blurring edges
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — Free · check how translated checkout labels fit at different widths and text sizes
+- [Refero Styles](https://styles.refero.design) — Free · DESIGN.md examples for AI agents
+- [TypeUI](https://typeui.sh) — Freemium · open-source CLI to generate/manage DESIGN.md & SKILL.md for AI coding
+- [designmd.supply](https://designmd.supply) — Free · turn any public domain into an AI-ready DESIGN.md
+- [Neuform](https://neuform.ai) — Freemium · AI landing page builder with remix templates
+- [DesignMD](https://designmd.me) — Freemium · generate DESIGN.md files with AI
+- [getdesign.md](https://getdesign.md) — Freemium · DESIGN.md collection for AI coding agents
+- [Niblet](https://niblet.pymodel.com/) — Freemium · UI design references for AI coding agents
+- [DESIGNmd](https://designmd.ai) — Free · design systems as Markdown for AI coding
+- [Impeccable](https://impeccable.style/) — Freemium · design vocabulary and anti-slop frontend skill for agents
+- [Three.js Skills](https://github.com/cloudai-x/threejs-skills) — Free · Three.js knowledge base skills for AI coding agents
+- [Higgsfield](https://higgsfield.ai/) — Freemium · AI image and video generation suite with MCP
+- [Brag](https://github.com/latent-spaces/brag) — Free · open-source product demo video generator
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Free · Blender integration for Claude and MCP clients
+- [Seele AI](https://www.seeles.ai/) — Freemium · generate 3D game props from text or reference images
+- [OpenAI Dots](https://openai.com/index/introducing-dots/) — Paid · Astra 6 visual workflow for presentations and 3D creation
+- [Orkas](https://orkas.ai/) — Freemium · desktop workspace with specialist AI agents for interface design and video production
+- [InkRoom Image MCP](https://inkroom.ai/en/solutions/mcp-server) — Paid · generate and edit images via MCP with an InkRoom account, token and paid credits
+- [Kite (kite.new)](https://kite.new) — Freemium · agent-first design tool: AI agents connect via hosted MCP and draw editable layers on the same canvas the team edits
+- [openmotion.design](https://openmotion.design/) — Free
+- [Gooey (Jakub Antalik)](https://gooey.jakubantalik.com/) — Free
+- [Kitbitz](https://kitbitz.art/) — Free
+- [Renotch](https://github.com/yosaiy/renotch) — Free
+- [Animations.dev](https://animations.dev) — Paid · animation tutorials & components
+- [Easing.dev](https://www.easing.dev) — Free · easing curve presets & generators
+- [UI Land](https://ui.land) — Free · animation library & playground
+- [Fancy Components](https://www.fancycomponents.dev) — Free · animation components
+- [Interfaces.dev](https://interfaces.dev) — Paid · animated UI components
+- [cmdk](https://github.com/dip/cmdk) — Free · fast command palette (React)
+- [Morphrig](https://morphrig.dev) — Free · morphing/motion playground
+- [UI Playbook](https://uiplaybook.dev) — Free · UI patterns & interactions
+- [UI Camera](https://ui.camera) — Pricing unverified · browser tool for turning UI into product photos and videos
+- [CRD UI](https://crd-ui.juanda.co/) — Free · component library
+- [DesignEng Club](https://designeng.club/) — Free · design engineering community
+- [ReMynd](https://remyndai.com) — Freemium · local screen capture, audio transcription, search and MCP. Paid plans add cloud backup and other features
 
 ## Prompts
 
-- [prompts.chat](https://prompts.chat)
-- [ChatGPT Shortcut](https://www.aishort.top/en)
-- [The Big Prompt Library](https://github.com/0xeb/TheBigPromptLibrary)
-- [Leaked System Prompts](https://github.com/jujumilk3/leaked-system-prompts)
-- [Awesome AI System Prompts](https://github.com/dontriskit/awesome-ai-system-prompts)
-- [MotionSites AI](https://motionsites.ai/) — (145 prompts)
-- [Jiro Build](https://jiro.build/) — (392 prompts)
-- [SceneAI](https://sceneai.art/) — (31 prompts)
-- [ScrollTide](https://scrolltide.co) — 600+ complete website prompts and design briefs
-- [Prompt Motion](https://prompt-motion.com/) — motion video references with prompts and skills behind them
-- [Prompt Engineering Guide](https://www.promptingguide.ai/)
-- [Awesome Prompt Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering)
-- [ChatGPT Personas](https://github.com/f/awesome-chatgpt-prompts) — (6 personas)
+- [prompts.chat](https://prompts.chat) — Free
+- [ChatGPT Shortcut](https://www.aishort.top/en) — Free
+- [The Big Prompt Library](https://github.com/0xeb/TheBigPromptLibrary) — Free
+- [Leaked System Prompts](https://github.com/jujumilk3/leaked-system-prompts) — Free
+- [Awesome AI System Prompts](https://github.com/dontriskit/awesome-ai-system-prompts) — Free
+- [MotionSites AI](https://motionsites.ai/) — Freemium · (145 prompts)
+- [Jiro Build](https://jiro.build/) — Freemium · (392 prompts)
+- [SceneAI](https://sceneai.art/) — Freemium · (31 prompts)
+- [ScrollTide](https://scrolltide.co) — Freemium · 600+ complete website prompts and design briefs
+- [Prompt Motion](https://prompt-motion.com/) — Freemium · motion video references with prompts and skills behind them
+- [Prompt Engineering Guide](https://www.promptingguide.ai/) — Free
+- [Awesome Prompt Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) — Free
+- [ChatGPT Personas](https://github.com/f/awesome-chatgpt-prompts) — Free · (6 personas)

@@ -1,22 +1,22 @@
 # Design Systems
 
-- [AI for Business](https://www.dayos.com)
-- [Apple (España)](https://www.apple.com/macbook-neo)
-- [Apple](https://www.apple.com)
-- [Auros](https://auros.global)
-- [Calendly.com](https://calendly.com)
-- [Ciridae](https://www.ciridae.com)
-- [Duolingo](https://duolingo.com)
-- [General Intelligence Company](https://www.generalintelligencecompany.com)
-- [Home](https://www.newformcap.com)
-- [Lamborghini.com](https://lamborghini.com)
-- [Linear](https://linear.app)
-- [Mercury](https://mercury.com)
-- [Notion](https://notion.so)
-- [ORYZO AI](https://oryzo.ai)
-- [Pop Site](https://pop.site)
-- [Slash](https://www.slash.com)
-- [Slush](https://slush.app)
-- [Steep](https://steep.app)
-- [Superpower](https://superpower.com)
-- [Crafted by GC](https://dala.craftedbygc.com)
+- [AI for Business](https://www.dayos.com) — Free
+- [Apple (España)](https://www.apple.com/macbook-neo) — Free
+- [Apple](https://www.apple.com) — Free
+- [Auros](https://auros.global) — Free
+- [Calendly.com](https://calendly.com) — Free
+- [Ciridae](https://www.ciridae.com) — Free
+- [Duolingo](https://duolingo.com) — Free
+- [General Intelligence Company](https://www.generalintelligencecompany.com) — Free
+- [Home](https://www.newformcap.com) — Free
+- [Lamborghini.com](https://lamborghini.com) — Free
+- [Linear](https://linear.app) — Free
+- [Mercury](https://mercury.com) — Free
+- [Notion](https://notion.so) — Free
+- [ORYZO AI](https://oryzo.ai) — Free
+- [Pop Site](https://pop.site) — Free
+- [Slash](https://www.slash.com) — Free
+- [Slush](https://slush.app) — Free
+- [Steep](https://steep.app) — Free
+- [Superpower](https://superpower.com) — Free
+- [Crafted by GC](https://dala.craftedbygc.com) — Free

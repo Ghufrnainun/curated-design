@@ -1,0 +1,513 @@
+Category,Resource,Catalog URL,Pricing,Evidence URL,Evidence,Chrome HTTP status
+Component Libraries,Radix UI,https://radix-ui.com/,Free,https://radix-ui.com/,Project offers its library as open source.,200
+Component Libraries,Radix Themes,https://radix-ui.com/themes,Free,https://radix-ui.com/themes,Project offers its library as open source.,200
+Component Libraries,Ark UI,https://ark-ui.com/,Freemium,https://ark-ui.com/plus,Open primitives and premium Plus examples.,200
+Component Libraries,Base UI,https://base-ui.com/,Free,https://base-ui.com/,Public component source under the MIT license.,200
+Component Libraries,React Aria,https://react-spectrum.adobe.com/react-aria/,Free,https://registry.npmjs.org/react-aria/latest,Public react-aria package under Apache-2.0.,200
+Component Libraries,Headless UI,https://headlessui.com/,Free,https://registry.npmjs.org/@headlessui%2freact/latest,Public @headlessui/react package under MIT.,200
+Component Libraries,Reach UI,https://github.com/reach/reach-ui,Free,https://github.com/reach/reach-ui,Public component source under the MIT license.,200
+Component Libraries,Ariakit,https://ariakit.org/,Free,https://ariakit.org/,Project offers its library as open source.,200
+Component Libraries,Park UI,https://github.com/chakra-ui/park-ui,Free,https://github.com/chakra-ui/park-ui,Public component source under the MIT license.,200
+Component Libraries,Reka UI,https://reka-ui.com/,Free,https://reka-ui.com/,Project offers its library as open source.,200
+Component Libraries,Zag,https://zagjs.com/,Free,https://registry.npmjs.org/@zag-js%2faccordion/latest,Public @zag-js/accordion package under MIT.,200
+Component Libraries,Oruga UI,https://oruga-ui.com/,Free,https://oruga-ui.com/,Public component source under the MIT license.,200
+Component Libraries,Beautiful UI,https://www.beautifului.dev/,Free,https://www.beautifului.dev/,Public component source under the MIT license.,200
+Component Libraries,shadcn/ui,https://ui.shadcn.com/,Free,https://registry.npmjs.org/shadcn/latest,Public shadcn package under MIT.,200
+Component Libraries,ObsidianUI,https://obsidianui.dev,Free,https://obsidianui.dev,Public component source under the MIT license.,200
+Component Libraries,Chakra UI,https://chakra-ui.com/,Freemium,https://chakra-ui.com/,Open components and premium Chakra UI Pro templates.,200
+Component Libraries,Mantine,https://mantine.dev/,Free,https://mantine.dev/,Project offers its library as open source.,200
+Component Libraries,Ant Design,https://ant.design/,Free,https://registry.npmjs.org/antd/latest,Public antd package under MIT.,200
+Component Libraries,Material UI,https://mui.com/,Freemium,https://mui.com/,Free core components and commercial MUI X tiers.,200
+Component Libraries,Next UI / Hero UI,https://nextui.org/,Freemium,https://nextui.org/,Free components and HeroUI Pro templates.,200
+Component Libraries,PrimeReact,https://primereact.org/,Freemium,https://primereact.org/,Public component packages and premium UI kits.,200
+Component Libraries,React Bootstrap,https://react-bootstrap.github.io/,Free,https://registry.npmjs.org/react-bootstrap/latest,Public react-bootstrap package under MIT.,200
+Component Libraries,Blueprint UI,https://blueprintjs.com/,Free,https://blueprintjs.com/,Public component source under an Apache license.,200
+Component Libraries,Elastic UI,https://eui.elastic.co/,Free,https://eui.elastic.co/,Public installation instructions and dual licensing with usage restrictions.,200
+Component Libraries,Tamagui,https://tamagui.dev/,Freemium,https://tamagui.dev/takeout,Open framework and paid Takeout starter kits.,200
+Component Libraries,KumoUI,https://kumo-ui.com/,Free,https://kumo-ui.com/,Public Cloudflare Kumo source and component installation guide.,200
+Component Libraries,21st.dev,https://21st.dev/,Freemium,https://21st.dev/,Free account access and paid credits.,200
+Component Libraries,beUI,https://beui.dev/,Freemium,https://beui.dev/,Free components and beUI Pro.,200
+Component Libraries,DaisyUI,https://daisyui.com/,Freemium,https://daisyui.com/store/,Free CSS components and optional premium templates.,200
+Component Libraries,Flowbite,https://flowbite.com/,Freemium,https://flowbite.com/pro/,Free core library and premium Flowbite Pro blocks.,200
+Component Libraries,React95,https://react95.io/,Free,https://registry.npmjs.org/react95/latest,Public react95 package under MIT.,200
+Component Libraries,Rebass,https://rebassjs.org/,Free,https://github.com/rebassjs/rebass,MIT-licensed React source on GitHub.,403
+Component Libraries,Theme UI,https://theme-ui.com/,Free,https://registry.npmjs.org/theme-ui/latest,Public theme-ui package under MIT.,200
+Component Libraries,Semantic UI React,https://react.semantic-ui.com/,Free,https://registry.npmjs.org/semantic-ui-react/latest,Public semantic-ui-react package under MIT.,200
+Component Libraries,Great UI,https://www.great-ui.com/,Free,https://www.great-ui.com/,Project offers its library as open source.,200
+Component Libraries,Badtz UI,https://www.badtz-ui.com/,Freemium,https://www.badtz-ui.com/,Free React library and Pro blocks.,200
+Component Libraries,Kokonut UI,https://kokonutui.com/,Freemium,https://kokonutui.com/,Free components and Kokonut UI Pro.,200
+Component Libraries,Canvas UI,https://canvasui.dev/,Free,https://canvasui.dev/,Public component source under the MIT license.,200
+Component Libraries,Oxbow UI,https://oxbowui.com/,Free,https://oxbowui.com/,Public component source under the MIT license.,200
+Component Libraries,Coss UI,https://coss.com/ui,Free,https://coss.com/ui,Project offers its library as open source.,200
+Component Libraries,Klarden UI,https://klarden.vercel.app,Free,https://klarden.vercel.app,Project offers its library as open source.,200
+Component Libraries,Soralabs UI,https://ui.soralabs.io.vn,Free,https://ui.soralabs.io.vn/pricing,Official pricing explicitly offers all components for free.,200
+Component Libraries,Unlumen UI,https://ui.unlumen.com,Freemium,https://ui.unlumen.com/pricing,Public primitives and premium component plans.,200
+Component Libraries,Iconiq UI,https://iconiqui.com,Free,https://iconiqui.com,Project offers its library as open source.,200
+Component Libraries,Panel UI,https://panelui.dev,Free,https://panelui.dev,Public component source under the MIT license.,200
+Component Libraries,Opensource UI,https://opensourceui.in,Free,https://opensourceui.in,Project offers its library as open source.,200
+Component Libraries,UI Layouts,https://www.ui-layouts.com/,Freemium,https://www.ui-layouts.com/,Open component library and Pro blocks.,200
+Component Libraries,Salt,https://www.saltdesignsystem.com/,Free,https://www.saltdesignsystem.com/,Project offers its library as open source.,200
+Component Libraries,Rsuite,https://rsuitejs.com/,Free,https://rsuitejs.com/,Public component source under the MIT license.,200
+Component Libraries,Grommet,https://v2.grommet.io/,Free,https://registry.npmjs.org/grommet/latest,Public grommet package under Apache-2.0.,200
+Component Libraries,Evergreen,https://evergreen.segment.com/,Free,https://registry.npmjs.org/evergreen-ui/latest,Public evergreen-ui package under MIT.,200
+Component Libraries,React Mosaic,https://nomcopter.github.io/react-mosaic/,Free,https://registry.npmjs.org/react-mosaic-component/latest,Public react-mosaic-component package under Apache-2.0.,200
+Component Libraries,Nexvyn UI,https://ui.nexvyn.dev,Free,https://ui.nexvyn.dev,Project offers free components or assets.,200
+Component Libraries,Spell UI,https://spell.sh,Free,https://spell.sh,React components published through the linked Spell UI repository.,200
+Component Libraries,Balsa UI,https://balsa-ui.com/,Free,https://balsa-ui.com/,Open-code Vue and React components.,200
+Component Libraries,Shadcn Blocks,https://shadcnblocks.com,Freemium,https://www.shadcnblocks.com/pricing,Free blocks and lifetime Pro plans.,200
+Component Libraries,Shadcncraft,https://shadcncraft.com,Freemium,https://shadcncraft.com,Free tier and paid block bundles.,200
+Component Libraries,Shadcn Studio,https://shadcnstudio.com,Freemium,https://shadcnstudio.com,Free components and premium templates.,200
+Component Libraries,Watermelon UI,https://github.com/WatermelonCorp/watermelon-platform,Free,https://github.com/WatermelonCorp/watermelon-platform,Public component source under the MIT license.,200
+Component Libraries,Spectrum HQ UI,https://ui.spectrumhq.in,Free,https://ui.spectrumhq.in,Project offers its library as open source.,200
+Component Libraries,Rare UI,https://rareui.com,Free,https://www.rareui.com/,Official site describes free and open-source animated components.,200
+Component Libraries,Tailark,https://tailark.com,Freemium,https://tailark.com/pricing,Free pages and blocks alongside paid plans.,200
+Component Libraries,Bencho,https://bencho.dev,Freemium,https://bencho.dev/pricing,Free tier and Bencho Pro access.,200
+Component Libraries,Componentry,https://componentry.dev,Free,https://componentry.dev,Public component source under the MIT license.,200
+Component Libraries,Trovecn,https://www.trovecn.dev/,Free,https://www.trovecn.dev/,Public source repository and locally installable controls.,200
+Component Libraries,Trophy,https://ui.trophy.so,Free,https://ui.trophy.so,Public component source under the MIT license.,200
+Component Libraries,Chand Hai Components,https://chanhdai.com/components,Free,https://chanhdai.com/components,Public component source under the MIT license.,200
+Component Libraries,Originkit,https://www.originkit.dev,Free,https://www.originkit.dev,Project offers free components or assets.,200
+Component Libraries,Blocks,https://blocks.so,Free,https://blocks.so,Project offers its library as open source.,200
+Component Libraries,Stisla,https://stisla.dev/,Free,https://stisla.dev/,Public template source linked from the project documentation.,200
+Component Libraries,Aceternity UI,https://ui.aceternity.com/,Freemium,https://ui.aceternity.com/,Free animated components and paid bundles.,200
+Component Libraries,Magic UI,https://magicui.design/,Freemium,https://magicui.design/,Free components and paid Magic UI Pro blocks.,200
+Component Libraries,Animate UI,https://animate-ui.com/,Free,https://animate-ui.com/,Public source repository and installable animated primitives.,200
+Component Libraries,Motion-Primitives,https://motion-primitives.com/,Freemium,https://motion-primitives.com/,Open primitives and optional Pro components.,200
+Component Libraries,Motion,https://motion.dev,Freemium,https://motion.dev,Open animation package with premium Motion+ assets.,200
+Component Libraries,Hover.dev,https://www.hover.dev/,Freemium,https://www.hover.dev/,Free code examples and paid full access.,200
+Component Libraries,MicroInteractions UI,https://www.microinteractionsui.com/,Free,https://www.microinteractionsui.com/,Public React examples and linked component source.,200
+Component Libraries,Annnimate,https://annnimate.com/,Freemium,https://annnimate.com/,Free components and paid Studio library subscription.,200
+Component Libraries,React Bits,https://reactbits.dev,Freemium,https://reactbits.dev,Free components and React Bits Pro.,200
+Component Libraries,Evil Buttons,https://evilbuttons.com,Free,https://evilbuttons.com,Public examples and freely accessible library resources.,200
+Component Libraries,Skiper UI,https://skiper-ui.com/,Freemium,https://skiper-ui.com/,Free and Pro components.,200
+Component Libraries,Vengeance UI,https://www.vengenceui.com/,Free,https://www.vengenceui.com/,Public component installation examples and layouts.,200
+Component Libraries,useLayouts,https://uselayouts.com,Free,https://uselayouts.com,Public component source under the MIT license.,200
+Component Libraries,Cult UI,https://cult-ui.com,Freemium,https://cult-ui.com,MIT components and paid Pro blocks.,200
+Component Libraries,Animmaster Lib,https://animmasterlib.dev/,Paid,https://animmasterlib.dev/,Paid access plans for the PRO component library.,200
+Component Libraries,Transitions,https://transitions.dev,Freemium,https://transitions.dev,Free tier and Pro-only transitions.,200
+Component Libraries,Jakub Antalik,https://github.com/jakubantalik,Free,https://github.com/jakubantalik,Public developer profile and public repositories only.,200
+Component Libraries,MotionVibe Studio,https://www.motionvibe-studio.com/,Freemium,https://www.motionvibe-studio.com/,Editor FAQ confirms a free tier with basic keyframes and exports up to 1080p.,200
+Component Libraries,Tegaki,https://gkurt.com/tegaki/,Free,https://gkurt.com/tegaki/,Public component source under the MIT license.,200
+Component Libraries,AnimateIcons,https://animateicons.in/,Free,https://animateicons.in/,Project offers its library as open source.,200
+Component Libraries,Animated Icons by gorkem-bwl,https://animated-icons.vercel.app,Free,https://animated-icons.vercel.app,Public component source under the MIT license.,200
+Component Libraries,Line MD,https://icon-sets.iconify.design/line-md/,Free,https://icon-sets.iconify.design/line-md/,Public examples and freely accessible library resources.,200
+Component Libraries,Iconimate,https://iconimate.app/,Free,https://iconimate.app/,Public component source under the MIT license.,200
+Component Libraries,LivelyIcons,https://livelyicons.com/,Free,https://livelyicons.com/,Public icons repository and documentation.,200
+Component Libraries,CSSVG Icons,https://icon.cssvg.com/,Free,https://icon.cssvg.com/,Public component source under the MIT license.,200
+Component Libraries,React UseAnimations,https://react.useanimations.com/,Free,https://react.useanimations.com/,Public component source under the MIT license.,200
+Component Libraries,Motion Icons,https://github.com/Garvit1000/motion-icons,Free,https://github.com/Garvit1000/motion-icons,Public component source under the MIT license.,200
+Component Libraries,Morphicons,https://github.com/guillermolg00/morphicons,Free,https://github.com/guillermolg00/morphicons,Public component source under the MIT license.,200
+Component Libraries,Evil Charts,https://evilcharts.com,Free,https://evilcharts.com,Public examples and freely accessible library resources.,200
+Component Libraries,Dither Charts,https://www.tripwire.sh/dither-kit,Free,https://www.tripwire.sh/dither-kit,Public chart installation commands and code examples.,200
+Component Libraries,Number Flow,https://number-flow.barvian.me/,Free,https://registry.npmjs.org/@number-flow%2freact/latest,Public @number-flow/react package under MIT.,200
+Component Libraries,Liveline,https://benji.org/liveline,Free,https://registry.npmjs.org/liveline/latest,Public liveline package under MIT.,200
+Component Libraries,Mapcn,https://www.mapcn.dev/,Free,https://www.mapcn.dev/,Project offers its library as open source.,200
+Component Libraries,COBE,https://github.com/shuding/cobe,Free,https://github.com/shuding/cobe,Public component source under the MIT license.,200
+Component Libraries,Paper Shaders,https://shaders.paper.design/,Free,https://registry.npmjs.org/@paper-design%2fshaders/latest,Public @paper-design/shaders package under Apache-2.0.,200
+Component Libraries,WebGPU Storm Clouds,https://anriku-ventures.github.io/webgpu-storm-clouds/,Free,https://anriku-ventures.github.io/webgpu-storm-clouds/,Public WebGPU example and shader viewer.,200
+Component Libraries,PatternCraft,https://patterncraft.fun,Free,https://patterncraft.fun,Project offers free components or assets.,200
+Component Libraries,Fold Gradient,https://github.com/mattrothenberg/fold-gradient,Free,https://github.com/mattrothenberg/fold-gradient,Public component source under the MIT license.,200
+Component Libraries,Super Visuals,https://www.figma.com/design/1RjQY50dy7t9SucZtAIb1p/Super-Visuals--Backgrounds-Library.,Free,https://tastebase.design/illustrations/super-visuals,Tastebase lists the matching Figma file as free. Direct Figma access was blocked.,403
+Component Libraries,Blob Avatar,https://blobatar.dev,Free,https://blobatar.dev,Public component source under the MIT license.,200
+Component Libraries,Avatars by Outpace Studio,https://avatars.outpacestudios.com,Free,https://avatars.outpacestudios.com,Public component source under the MIT license.,200
+Component Libraries,Oreo Avatars,https://oreo-design-avatar.vercel.app/,Free,https://oreo-design-avatar.vercel.app/,Public component source under the MIT license.,200
+Component Libraries,Dot Matrix Loaders,https://dotmatrix.zzzzshawn.cloud/,Free,https://dotmatrix.zzzzshawn.cloud/,Project offers its library as open source.,200
+Component Libraries,Boneyard,https://github.com/0xGF/boneyard,Free,https://github.com/0xGF/boneyard,Public component source under the MIT license.,200
+Component Libraries,Audio UI,https://www.audio-ui.dev/,Free,https://www.audio-ui.dev/,Public component source under the MIT license.,200
+Component Libraries,Soundcn,https://soundcn.xyz,Free,https://soundcn.xyz,Project offers its library as open source.,200
+Component Libraries,UI SFX,https://github.com/romainsimon/uisfx,Free,https://github.com/romainsimon/uisfx,Public component source under the MIT license.,200
+Component Libraries,Page Mascot,https://koboyo.com/page-mascot,Free,https://koboyo.com/page-mascot,Public mascot skill instructions and GitHub link.,200
+Component Libraries,assistant-ui,https://assistant-ui.com,Freemium,https://assistant-ui.com,Open React library and optional paid hosted services.,200
+Component Libraries,driver.js,https://driverjs.com,Free,https://driverjs.com,Public component source under the MIT license.,200
+Component Libraries,Ink (React CLI),https://term.ink/,Free,https://term.ink/,Public component source under the MIT license.,200
+Component Libraries,Element Plus,https://element-plus.org/,Free,https://element-plus.org/,Public component source under the MIT license.,200
+Component Libraries,Naive UI,https://www.naiveui.com/,Free,https://registry.npmjs.org/naive-ui/latest,Public naive-ui package under MIT.,200
+Component Libraries,Semi Design,https://semi.design/,Free,https://registry.npmjs.org/@douyinfe%2fsemi-ui/latest,Public @douyinfe/semi-ui package under MIT.,200
+Component Libraries,Arco Design,https://arco.design/,Free,https://registry.npmjs.org/@arco-design%2fweb-react/latest,Public @arco-design/web-react package under MIT.,200
+Component Libraries,TDesign,https://tdesign.tencent.com/,Free,https://registry.npmjs.org/tdesign-vue-next/latest,Public tdesign-vue-next package under MIT.,200
+Component Libraries,Vant,https://vant-ui.github.io/,Free,https://registry.npmjs.org/vant/latest,Public vant package under MIT.,200
+Component Libraries,NutUI,https://nutui.jd.com/,Free,https://registry.npmjs.org/@nutui%2fnutui/latest,Public @nutui/nutui package under MIT.,200
+Component Libraries,Ant Design Vue,https://antdv.com/,Free,https://registry.npmjs.org/ant-design-vue/latest,Public ant-design-vue package under MIT.,200
+Component Libraries,iView / View Design,https://www.iviewui.com/,Free,https://registry.npmjs.org/view-design/latest,Public view-design package under MIT.,200
+Component Libraries,WeUI,https://github.com/Tencent/weui,Free,https://github.com/Tencent/weui,Public component source under the MIT license.,200
+Component Libraries,Vux,https://vux.li/,Free,https://vux.li/,Public component source under the MIT license.,200
+Component Libraries,Fusion Design,https://fusion.design/,Free,https://registry.npmjs.org/@alifd%2fnext/latest,Public @alifd/next package under MIT.,200
+Component Libraries,Zent,https://zent.youzan.com/,Free,https://registry.npmjs.org/zent/latest,Public zent package under MIT.,200
+Component Libraries,HiUI,https://xiaomi.github.io/hiui/,Free,https://registry.npmjs.org/@hi-ui%2fhiui/latest,Public @hi-ui/hiui package under MIT.,200
+Component Libraries,Ant Design Mobile,https://mobile.ant.design/,Free,https://registry.npmjs.org/antd-mobile/latest,Public antd-mobile package under MIT.,200
+Component Libraries,Varlet,https://varletjs.org/,Free,https://registry.npmjs.org/@varlet%2fui/latest,Public @varlet/ui package under MIT.,200
+Component Libraries,Vuetify,https://vuetifyjs.com/,Freemium,https://vuetifyjs.com/en/themes/premium/,Open framework with free and premium themes.,200
+Component Libraries,PrimeVue,https://primevue.org/,Freemium,https://primevue.org/,Public Vue components and premium UI kits.,200
+Component Libraries,Element UI,https://element.eleme.io/,Free,https://registry.npmjs.org/element-ui/latest,Public element-ui package under MIT.,200
+Component Libraries,BootstrapVue,https://bootstrap-vue.org/,Free,https://bootstrap-vue.org/,Public component source under the MIT license.,200
+Component Libraries,Buefy,https://buefy.org/,Free,https://registry.npmjs.org/buefy/latest,Public buefy package under MIT.,200
+Component Libraries,Konsta UI,https://konstaui.com/,Free,https://konstaui.com/,Public component source under the MIT license.,200
+Component Libraries,Quasar,https://quasar.dev/,Free,https://quasar.dev/,Public component source under the MIT license.,200
+Component Libraries,Gestalt (Pinterest),https://gestalt.pinterest.systems/,Free,https://registry.npmjs.org/gestalt/latest,Public gestalt package under Apache-2.0.,200
+Component Libraries,Paste (Twilio),https://paste.twilio.design/,Free,https://paste.twilio.design/,Public component source under the MIT license.,200
+Component Libraries,Spectrum (Adobe),https://spectrum.adobe.com/,Free,https://registry.npmjs.org/@adobe%2freact-spectrum/latest,Public @adobe/react-spectrum package under Apache-2.0.,200
+Component Libraries,Fluent (Microsoft),https://fluent2.microsoft.design/,Free,https://registry.npmjs.org/@fluentui%2freact/latest,Public @fluentui/react package under MIT.,200
+Component Libraries,Polaris (Shopify),https://polaris.shopify.com/,Free,https://polaris.shopify.com/,Public Polaris documentation and components for the Shopify ecosystem.,200
+Component Libraries,Primer (GitHub),https://primer.style/,Free,https://registry.npmjs.org/@primer%2freact/latest,Public @primer/react package under MIT.,200
+Component Libraries,Pajamas (GitLab),https://design.gitlab.com/,Free,https://registry.npmjs.org/@gitlab%2fui/latest,Public @gitlab/ui package under MIT.,200
+Component Libraries,Leafygreen (MongoDB),https://www.mongodb.design/,Free,https://www.mongodb.design/,Project offers its library as open source.,200
+Component Libraries,Carbon (IBM),https://carbondesignsystem.com/,Free,https://carbondesignsystem.com/,Project offers its library as open source.,200
+Component Libraries,Lightning (Salesforce),https://lightningdesignsystem.com/,Free,https://registry.npmjs.org/@salesforce-ux%2fdesign-system/latest,Public @salesforce-ux/design-system package under BSD-3-Clause.,Navigation failed
+Component Libraries,Ring UI (JetBrains),https://jetbrains.github.io/ring-ui/,Free,https://registry.npmjs.org/@jetbrains%2fring-ui/latest,Public @jetbrains/ring-ui package under Apache-2.0.,200
+Component Libraries,HIG (Autodesk),https://github.com/Autodesk/hig,Free,https://github.com/Autodesk/hig,Public component source under an Apache license.,200
+Component Libraries,Onsen UI,https://onsen.io/,Free,https://registry.npmjs.org/onsenui/latest,Public onsenui package under Apache-2.0.,200
+Component Libraries,NativeBase,https://nativebase.io/,Freemium,https://nativebase.io/,Open library and paid starter screens.,200
+Component Libraries,Gluestack UI,https://gluestack.io/,Freemium,https://gluestack.io/,MIT components and Pro screens.,200
+Component Libraries,Wix RN UI Lib,https://wix.github.io/react-native-ui-lib/,Free,https://registry.npmjs.org/react-native-ui-lib/latest,Public react-native-ui-lib package under MIT.,200
+Component Libraries,Bulma,https://bulma.io/,Free,https://bulma.io/,Public component source under the MIT license.,200
+Component Libraries,Semantic UI,https://semantic-ui.com/,Free,https://semantic-ui.com/,Public component source under the MIT license.,200
+Component Libraries,Toolcraft,https://toolcraft.sh/,Free,https://toolcraft.sh/,Project offers its library as open source.,200
+Component Libraries,Bloub,https://bloub.vercel.app,Free,https://bloub.vercel.app,Public animated SVG example.,200
+Component Libraries,Cuelume,https://cuelume.dev/,Free,https://registry.npmjs.org/cuelume/latest,Public cuelume package under MIT.,200
+Component Libraries,Amicro,https://amicro.vercel.app/,Free,https://amicro.vercel.app/,Site describes free and open-source UI effects.,200
+Component Libraries,Devl,https://www.devl.dev,Free,https://www.devl.dev,Public component source under the MIT license.,200
+Component Libraries,Interior,https://www.interior.dev,Freemium,https://www.interior.dev,Free React components and Interior Pro.,200
+Component Libraries,Pryzm Design,https://www.pryzm.design/,Freemium,https://www.pryzm.design/,Free creation tier and Pro features.,200
+Component Libraries,Pixel Perfect,https://github.com/vansh-nagar/Pixel-Perfect,Free,https://github.com/vansh-nagar/Pixel-Perfect,Public component source under the MIT license.,200
+Component Libraries,Fluid Functionality,https://www.fluidfunctionalism.com,Free,https://www.fluidfunctionalism.com,Project offers its library as open source.,200
+Component Libraries,AI CSS,https://www.aicss.dev,Freemium,https://www.aicss.dev/pricing,Free components and paid Pro source licenses.,200
+Component Libraries,Astryx Design,https://astryx.atmeta.com/,Free,https://astryx.atmeta.com/,Project offers its library as open source.,200
+Design Inspiration,Awwwards,https://www.awwwards.com/,Freemium,https://www.awwwards.com/pro,Public award gallery with paid Pro memberships and directory benefits.,200
+Design Inspiration,Mobbin,https://mobbin.com/,Freemium,https://mobbin.com/pricing,"Free account with limited browsing, Pro unlocks full access.",200
+Design Inspiration,Land Book,https://land-book.com/,Freemium,https://land-book.com/pro,Free browsing with Pro features and ad removal.,403
+Design Inspiration,Godly,https://godly.design/,Free,https://godly.design/,Public design gallery with search and individual references.,Navigation failed
+Design Inspiration,SiteInspire,https://siteinspire.com/,Free,https://siteinspire.com/,Public website showcase and category galleries.,200
+Design Inspiration,Curated Design,https://curated.design/,Freemium,https://curated.design/pricing/,Public browsing with advanced filters and features in Pro.,200
+Design Inspiration,CollectUI,https://collectui.com,Free,https://collectui.com,Public collection of daily interface examples.,200
+Design Inspiration,Landing Love,https://landing.love/,Freemium,https://www.landing.love/mcp/docs/,Public landing page examples with member-only MCP features.,403
+Design Inspiration,Recent Design,https://recent.design/,Free,https://recent.design/,Public design references and launch videos.,200
+Design Inspiration,Noiced,https://noiced.com/,Free,https://noiced.com/,Public daily inspiration feed.,200
+Design Inspiration,Seesaw,https://www.seesaw.website/,Free,https://www.seesaw.website/,Public gallery and free newsletter.,200
+Design Inspiration,Frontier Dialogues,https://www.frontierdialogues.com/,Free,https://www.frontierdialogues.com/,Public first edition of this design publication.,200
+Design Inspiration,60fps,https://60fps.design/,Freemium,https://60fps.design/pro,Free exploration with additional shots and features in Pro.,200
+Design Inspiration,Indexed Graphics,https://indexed.graphics/,Free,https://indexed.graphics/,"Public index of ads, sites and branding examples.",200
+Design Inspiration,Uiinspoo,https://uiinspoo.com/,Free,https://uiinspoo.com/,Public curated interface examples.,200
+Design Inspiration,Webinspoo,https://webinspoo.com/,Freemium,https://webinspoo.com/pricing,Free site browsing and filters with higher MCP allowances on paid plans.,200
+Design Inspiration,Refero,https://refero.design,Freemium,https://refero.design/pricing,"Permanent Free plan, with larger libraries and features in Pro.",200
+Design Inspiration,Lapa Ninja,https://www.lapa.ninja,Free,https://www.lapa.ninja,Public landing page and section galleries.,403
+Design Inspiration,Httpster,https://httpster.net,Free,https://httpster.net,"Public web design gallery, with filtering by style.",200
+Design Inspiration,Designspiration,https://www.designspiration.com,Freemium,https://www.designspiration.com/pro/,Public visual discovery with extra Pro account features.,200
+Design Inspiration,The Index,https://theindex.website,Free,https://theindex.website,"Open gallery of studios, foundries and designers.",200
+Design Inspiration,Pafolios,https://pafolios.com,Free,https://pafolios.com,Public portfolio examples by discipline.,200
+Design Inspiration,Dark Design,https://www.dark.design,Free,https://www.dark.design,Public gallery of dark-themed sites.,200
+Design Inspiration,Dark Mode Design,https://www.darkmodedesign.com,Free,https://www.darkmodedesign.com,Public dark interface gallery.,200
+Design Inspiration,H1 Gallery,https://h1gallery.com,Free,https://h1gallery.com,Public headline archive and free newsletter.,200
+Design Inspiration,Bento Grids,https://bentogrids.com,Free,https://bentogrids.com,Public bento layout examples and free templates.,200
+Design Inspiration,OGFolio,https://ogfolio.com,Free,https://ogfolio.com,Open Graph image archive available to browse.,200
+Design Inspiration,Savee,https://savee.it,Freemium,https://savee.it,"Free starter collection, higher limits and features on paid plans.",200
+Design Inspiration,Muzli,https://muz.li,Freemium,https://muz.li/pro/,Free design feed with a paid Pro upgrade.,200
+Design Inspiration,Cosmos,https://www.cosmos.so,Freemium,https://help.cosmos.so/en/articles/17508556-your-account-and-subscription,Free collection tool with Premium collaboration and export options.,200
+Design Inspiration,Showcase,https://showcase.supply,Free,https://showcase.supply,Public hand-picked website showcase.,Navigation failed
+Design Inspiration,Minimal Gallery,https://minimal.gallery,Free,https://minimal.gallery,Free to browse the site gallery. Templates are separate products.,200
+Design Inspiration,Kage,https://kage.design,Free,https://kage.design,Public examples and design categories.,200
+Design Inspiration,A1 Gallery,https://www.a1.gallery,Freemium,https://www.a1.gallery/pricing,Free browsing with paid upgrades to search and tools.,403
+Design Inspiration,Saaaspo,https://saaspo.com,Freemium,https://saaspo.com,Free account and browsing with a Pro upgrade.,200
+Design Inspiration,SearchSystem,https://www.searchsystem.co,Free,https://www.designeng.tools/resources/searchsystem,DesignEng reports free archive browsing. The original page requires human verification.,403
+Design Inspiration,BP&O,https://bpando.org,Freemium,https://bpando.org,Public articles with paid BP&O Plus membership.,200
+Design Inspiration,Landdding,https://landdding.com,Freemium,https://landdding.com/pro,Free browsing with Pro unlimited access.,200
+Design Inspiration,Wonderlist,https://wonderlist.design,Paid,https://wonderlist.design/pricing,A one-time purchase unlocks the full Figma design pack.,200
+Design Inspiration,WeDoFlow,https://wedoflow.com,Freemium,https://wedoflow.com,Page examples are public. Premium Webflow templates cost extra.,200
+Design Inspiration,Navbar Gallery,https://navbar.gallery/,Free,https://navbar.gallery/,Public navigation gallery explicitly described as free.,200
+Design Inspiration,404s.design,https://www.404s.design/,Free,https://www.404s.design/,Public collection of creative error pages.,200
+Design Inspiration,Footer Design,https://footer.design/,Free,https://footer.design/,Footer design gallery accessible without a subscription.,200
+Design Inspiration,Unsecton,https://www.unsection.com/,Freemium,https://www.unsection.com/pro,Free membership with additional Pro sections and features.,200
+Design Inspiration,CTA Gallery,https://cta.gallery/,Free,https://cta.gallery/,Public call-to-action reference gallery.,200
+Design Inspiration,Component Gallery,https://component.gallery/,Free,https://component.gallery/,Open design-system examples and component comparisons.,200
+Design Inspiration,Deck Gallery,https://deck.gallery/,Freemium,https://www.deck.gallery/terms/,"Public previews and timed full access to new decks, with paid archive access.",403
+Design Inspiration,Screens Design,https://screensdesign.com/,Freemium,https://screensdesign.com/pricing/,Public app library previews with full recordings on Pro.,200
+Design Inspiration,AppShot Gallery,https://appshot.gallery,Free,https://appshot.gallery,Public App Store screenshot gallery.,200
+Design Inspiration,GoodCart,https://goodcart.design,Free,https://www.goodcart.design/,Free account unlocks all screenshots and filters.,200
+Design Inspiration,Shoot,https://shoot.design,Free,https://shoot.design,Free to browse app screenshots and icons.,200
+Design Inspiration,PushKeen,https://pushkeen.ai,Free,https://pushkeen.ai,Public notification examples and optional donations.,200
+Design Inspiration,ABTest Design,https://abtest.design,Free,https://abtest.design,Public A/B test examples with results.,200
+Design Inspiration,Morphin Inspirations,https://morphin.dev/inspirations,Freemium,https://morphin.dev/pricing,Public inspiration gallery with paid component access.,200
+Design Inspiration,Shotreel,https://shotreel.app/,Freemium,https://shotreel.app/,A free account can export videos using selected templates. Pro expands options.,200
+Design Inspiration,DesignBookmark,https://designbookmark.com/,Freemium,https://designbookmark.com/pricing,Directory browsing is free. Motion Pro unlocks component code.,200
+Design Inspiration,Appllama,https://appllama.io/,Freemium,https://appllama.io/pricing,"Free daily access to two apps, with the full library on Pro.",200
+Design Inspiration,Graphical,https://graphicalui.com/,Paid,https://graphicalui.com/,One-time license purchase required for the editor.,200
+Design Inspiration,Drawably,https://drawably.dev/,Free,https://drawably.dev/,Public interactive UI controls and agent instructions.,200
+Design Inspiration,Amicons,https://amicons.design/,Freemium,https://amicons.design/,Free set of 300 icons with the full collection on Pro.,200
+Design Inspiration,Are.na,https://are.na/,Freemium,https://help.are.na/docs/account/billing-and-subscriptions,Free Guest connections are capped. Premium increases limits.,200
+Design Inspiration,Posts.design,https://posts.design/,Freemium,https://posts.design/pricing,Free browsing and paid upgrades for extra tools.,200
+Design Inspiration,Logosystem,https://logosystem.co/,Free,https://logosystem.co/,Public logo archive explicitly offered free of charge.,200
+Design Inspiration,Visual Journal,https://visualjournal.it/,Free,https://visualjournal.it/,Public visual journal with voluntary donations.,200
+Design Inspiration,Brand Guidelines,https://brandguidelines.net/,Freemium,https://www.brandguidelines.net/templates,Public brand references and a mix of free and paid templates.,200
+Design Inspiration,The Brand Identity,https://the-brandidentity.com/,Free,https://the-brandidentity.com/,Public editorial design references. The asset shop is separate.,200
+Design Inspiration,Fonts In Use,https://fontsinuse.com/,Free,https://fontsinuse.com/,Public typeface usage archive.,Navigation failed
+Design Inspiration,Iconly,https://iconly.design,Freemium,https://iconly.design/pricing,Free icon browsing is limited. Pro unlocks the full collection.,200
+Design Inspiration,Font In Logo,https://fontinlogo.com,Freemium,https://www.fontinlogo.com/pricing,"Free font discovery and styling, with paid downloads.",200
+Design Inspiration,LogoToUse,https://logotouse.com,Freemium,https://logotouse.com/pricing,Free logo browsing with paid Pro downloads.,200
+Design Inspiration,Fluid Shader,https://fluidshader.vercel.app/,Free,https://fluidshader.vercel.app/,Free WebGL fluid gradient editor.,200
+Design Inspiration,Shader Gradient,https://shadergradient.co,Free,https://github.com/ruucm/shadergradient,Public shader gradient source and usage instructions.,200
+Design Inspiration,Grainient,https://grainient.supply/,Freemium,https://grainient.supply/pricing,Free gradient assets alongside paid access to the full collection.,200
+Design Inspiration,Shadowlab,https://shadowlab.mocarski.design/,Free,https://shadowlab.mocarski.design/,Browser shadow editor with public controls and CSS copying.,200
+Design Inspiration,Kinetics,https://kinetics.colorion.co/,Free,https://kinetics.colorion.co/,Public CSS and React examples. Pro is advertised as a waitlist.,200
+Design Inspiration,Grids by Obys,https://grids.obys.agency/,Free,https://grids.obys.agency/,Public interactive grid design lesson.,200
+Design Inspiration,Viscose Carousel,https://github.com/Yousuf-developer/Viscose-carousel,Free,https://github.com/Yousuf-developer/Viscose-carousel,Public source code for the carousel demo.,200
+Design Inspiration,Colorflow,https://colorflow.ls.graphics,Free,https://colorflow.ls.graphics,"Free mesh gradient editor, including personal and commercial use.",200
+Design Inspiration,Design Spells,https://designspells.com,Free,https://designspells.com,Public design details and interaction gallery.,200
+Design Inspiration,Motionin,https://motionin.design,Freemium,https://motionin.design/pricing,Both free and paid interactive web sections.,200
+Design Inspiration,Ramps Studio,https://ramps.studio,Free,https://ramps.studio,Free design utilities and generated color ramps.,200
+Design Inspiration,Awesome Opus 5.5 Videos,https://github.com/yihui-dev/awesome-opus5-5-videos,Free,https://github.com/yihui-dev/awesome-opus5-5-videos,Public repository of video examples and prompts.,200
+Design Inspiration,Lemo Opuscar,https://github.com/lemomo-ai/lemo-opuscar,Free,https://github.com/lemomo-ai/lemo-opuscar,Public repository of reusable film-style prompts.,200
+Design Inspiration,mg-styles-15,https://github.com/Vincentwei1021/mg-styles-15,Free,https://github.com/Vincentwei1021/mg-styles-15,Public repository of motion design styles and prompts.,200
+Design Inspiration,ClaudeAnimationBase,https://github.com/JohnHeibel/ClaudeAnimationBase,Free,https://github.com/JohnHeibel/ClaudeAnimationBase,Public animation starter code.,200
+Design Inspiration,Awesome Claude Videos,https://github.com/athemeroy/awesome-claude-5-5-videos,Free,https://github.com/athemeroy/awesome-claude-5-5-videos,Public examples and source-linked workflows.,200
+Design Inspiration,Opus Video Prompts,https://github.com/joeseesun/opus-video-prompts,Free,https://github.com/joeseesun/opus-video-prompts,Public copyable prompts for code-rendered videos.,200
+Design Inspiration,PDoom Video (mexicat),https://github.com/mexicat/pdoom-video,Free,https://github.com/mexicat/pdoom-video,Public source repository for this video.,200
+Design Inspiration,PDoom Video (JohnHeibel),https://github.com/JohnHeibel/PDoomVideo,Free,https://github.com/JohnHeibel/PDoomVideo,Public source code for the video project.,200
+Design Inspiration,NENE Video,https://nene.video/,Freemium,https://nene.video/,Drafts and local editing are free. Higher-quality cloud exports use purchased credits.,200
+Design Inspiration,beUI Pro,https://pro.beui.dev/,Paid,https://pro.beui.dev/pricing,Lifetime purchase or individual template payment for the Pro collection.,200
+Design Inspiration,Tweakcn,https://tweakcn.com/,Freemium,https://tweakcn.com/pricing,Free theme editor with Pro features such as more saved themes.,200
+Design Inspiration,Uiverse,https://uiverse.io/,Free,https://uiverse.io/,MIT-licensed elements for personal and commercial use.,403
+Design Inspiration,Getlayers,https://getlayers.ai/,Freemium,https://www.getlayers.ai/pricing,Selected free layers and a paid library for production work.,200
+Design Inspiration,Smooth UI,https://smoothui.dev,Free,https://smoothui.dev,Public component docs and implementation examples.,200
+Design Inspiration,Oedis UI,https://oedisui.pages.dev,Free,https://oedisui.pages.dev,MIT-licensed UI components available without payment.,200
+Design Inspiration,Interface Craft,https://www.interfacecraft.dev/,Paid,https://www.interfacecraft.dev/,Three preview lessons are free. Full membership is paid and has a waitlist.,200
+Design Inspiration,Claude Directory,https://github.com/pulkitxm/claude-directory,Free,https://github.com/pulkitxm/claude-directory,Public repository of UI experiments.,200
+Design Inspiration,DialKit,https://dialkit.dev/,Free,https://dialkit.dev/,Public installation and usage guide for the developer toolkit.,200
+Design Inspiration,Pagy,https://pagy.co,Pricing unverified,https://pagy.co/templates,Free template previews as design references. The Pagy 3.0 builder is in private beta.,200
+Design Inspiration,Supaste,https://supaste.com,Paid,https://supaste.com,The Mac clipboard utility requires a one-time purchase. The iOS app is separate.,200
+Design Inspiration,Frameblox,https://frameblox.com,Paid,https://www.frameblox.com/pricing,One-time license for the Framer UI kit.,200
+Design Inspiration,Dock,https://dock.cool,Paid,https://dock.cool,Mac dock app sold under one-time licenses.,200
+Design Inspiration,Supahero,https://supahero.io,Free,https://supahero.io,Gallery browsing is free. Paid spots are for advertisers.,200
+Design Inspiration,Contentcore,https://contentcore.xyz,Paid,https://contentcore.xyz,A subscription is required for licensed output.,200
+Design Inspiration,Icoon,https://icoon.co,Freemium,https://www.icoon.co/pricing,Freebies alongside a paid icon and mockup collection.,200
+Design Inspiration,Mac App Supply,https://macapp.supply,Free,https://macapp.supply,Public Mac software directory. Listed apps have separate prices.,200
+Design Inspiration,Uncut,https://uncut.wtf,Free,https://uncut.wtf,Free typeface catalog with commercial-use downloads.,454
+Design Inspiration,Jitter,https://jitter.video,Freemium,https://jitter.video/pricing/,Free editor with paid upgrades for additional capabilities.,200
+Design Inspiration,Bruno,https://usebruno.com,Freemium,https://www.usebruno.com/pricing,Free API client with Pro and enterprise editions.,200
+Design Inspiration,SigNoz,https://signoz.io,Freemium,https://signoz.io/pricing/,Open-source self-hosting plus paid cloud service.,200
+Design Inspiration,Keycloak,https://keycloak.org,Free,https://keycloak.org,Open-source identity management software with public downloads.,200
+Design Inspiration,Appsmith,https://appsmith.com,Freemium,https://www.appsmith.com/pricing,Free open-source edition with paid business plans.,200
+Design Inspiration,Penpot,https://penpot.app,Freemium,https://penpot.app/pricing,Free design platform with paid team and enterprise plans.,200
+Design Inspiration,Gradient Buttons,https://gradientbuttons.colorion.co/,Free,https://gradientbuttons.colorion.co/,Public CSS gradient button examples.,200
+Design Inspiration,Text Effects,https://text-effects.colorion.co/,Free,https://text-effects.colorion.co/,Free CSS effects with copyable code.,200
+Design Inspiration,Parcelvoy,https://parcelvoy.com/,Free,https://parcelvoy.com/,Public open-source messaging platform.,200
+Design Inspiration,Kirki Templates,https://kirki.com/templates/,Freemium,https://kirki.com/pricing/,Free WordPress themes with additional paid template kits.,200
+Design Inspiration,Shotbase,https://shotbase.com/,Freemium,https://shotbase.com/,Capture and editing remain available after the Pro trial.,200
+Design Inspiration,T&DON,https://www.tndon.id/look-learn,Free,https://www.tndon.id/look-learn,Public report design reference page.,Navigation failed
+Design Inspiration,Kombai,https://kombai.com/,Freemium,https://kombai.com/pricing/,Free hobbyist plan with paid upgrades.,200
+Design Inspiration,Design Engineer,https://designengineer.io/,Free,https://designengineer.io/,Job listings are public. Employers pay to post.,200
+Design Inspiration,The Shape of Design,https://shapeofdesignbook.com/chapters/00-introduction/,Free,https://shapeofdesignbook.com/chapters/00-introduction/,Online book chapters are free to read. Print copies are sold separately.,200
+Design Inspiration,Why Craft Matters — Warp,https://www.youtube.com/watch?v=wxWwn7fw55A,Free,https://www.youtube.com/watch?v=wxWwn7fw55A,Public YouTube video.,Navigation failed
+Design Systems,AI for Business,https://www.dayos.com,Free,https://www.dayos.com,The AI for Business website is a public visual reference. Product pricing is separate.,200
+Design Systems,Apple (España),https://www.apple.com/macbook-neo,Free,https://www.apple.com/macbook-neo,The Apple (España) website is a public visual reference. Product pricing is separate.,200
+Design Systems,Apple,https://www.apple.com,Free,https://www.apple.com,The Apple website is a public visual reference. Product pricing is separate.,200
+Design Systems,Auros,https://auros.global,Free,https://auros.global,The Auros website is a public visual reference. Product pricing is separate.,200
+Design Systems,Calendly.com,https://calendly.com,Free,https://calendly.com,The Calendly.com website is a public visual reference. Product pricing is separate.,200
+Design Systems,Ciridae,https://www.ciridae.com,Free,https://www.ciridae.com,The Ciridae website is a public visual reference. Product pricing is separate.,200
+Design Systems,Duolingo,https://duolingo.com,Free,https://duolingo.com,The Duolingo website is a public visual reference. Product pricing is separate.,200
+Design Systems,General Intelligence Company,https://www.generalintelligencecompany.com,Free,https://www.generalintelligencecompany.com,The General Intelligence Company website is a public visual reference. Product pricing is separate.,200
+Design Systems,Home,https://www.newformcap.com,Free,https://www.newformcap.com,The Home website is a public visual reference. Product pricing is separate.,200
+Design Systems,Lamborghini.com,https://lamborghini.com,Free,https://lamborghini.com,The Lamborghini.com website is a public visual reference. Product pricing is separate.,200
+Design Systems,Linear,https://linear.app,Free,https://linear.app,The Linear website is a public visual reference. Product pricing is separate.,200
+Design Systems,Mercury,https://mercury.com,Free,https://mercury.com,The Mercury website is a public visual reference. Product pricing is separate.,200
+Design Systems,Notion,https://notion.so,Free,https://www.notion.com/,The Notion website is a public visual reference. Product pricing is separate.,403
+Design Systems,ORYZO AI,https://oryzo.ai,Free,https://oryzo.ai,The ORYZO AI website is a public visual reference. Product pricing is separate.,200
+Design Systems,Pop Site,https://pop.site,Free,https://pop.site,The Pop Site website is a public visual reference. Product pricing is separate.,200
+Design Systems,Slash,https://www.slash.com,Free,https://www.slash.com,The Slash website is a public visual reference. Product pricing is separate.,200
+Design Systems,Slush,https://slush.app,Free,https://slush.app,The Slush website is a public visual reference. Product pricing is separate.,200
+Design Systems,Steep,https://steep.app,Free,https://steep.app,The Steep website is a public visual reference. Product pricing is separate.,200
+Design Systems,Superpower,https://superpower.com,Free,https://superpower.com,The Superpower website is a public visual reference. Product pricing is separate.,Navigation failed
+Design Systems,Crafted by GC,https://dala.craftedbygc.com,Free,https://dala.craftedbygc.com,The Crafted by GC website is a public visual reference. Product pricing is separate.,200
+Developer Tools,tints.dev,https://tints.dev,Free,https://github.com/SimeonGriggs/tints.dev,The Tailwind color generator is available from its creator as public source code.,403
+Developer Tools,Poline,https://meodai.github.io/poline/,Free,https://meodai.github.io/poline/,Poline offers the MIT-licensed library and its color playground.,200
+Developer Tools,Palettes (vis4),https://www.vis4.net/palettes/,Free,https://www.vis4.net/palettes/,The public chroma.js palette helper displays the controls without a sales gate.,200
+Developer Tools,Lutgen,https://lut.sh/app,Free,https://lut.sh/app,The browser version of Lutgen is publicly available.,200
+Developer Tools,Colour Contrast Checker,https://colourcontrast.cc,Free,https://colourcontrast.cc,"Color contrast checks are available directly, with voluntary support.",200
+Developer Tools,vibeprompts.dev,https://vibeprompts.dev/,Free,https://vibeprompts.dev/,Prompt and Tailwind snippet examples are accessible in the public gallery.,200
+Developer Tools,Hue,https://hue.tools,Free,https://hue.tools,The browser toolbox exposes color conversion and mixing tools.,200
+Developer Tools,Happy Hues,https://www.happyhues.co,Free,https://www.happyhues.co,The palette showcase allows visitors to switch colors in context.,200
+Developer Tools,Huemint,https://huemint.com,Free,https://huemint.com,The palette generator is available directly on the site.,200
+Developer Tools,Pigment,https://pigment.shapefactory.co,Free,https://pigment.shapefactory.co,The public Pigment generator offers interactive palette exploration.,200
+Developer Tools,Gradient,https://gradient.shapefactory.co,Free,https://gradient.shapefactory.co,ShapeFactory makes the gradient generator available directly.,200
+Developer Tools,Feralui Gradients,https://feralui.dev/gradients,Free,https://feralui.dev/gradients,The gradient builder is explicitly offered for free.,200
+Developer Tools,RampenSau,https://meodai.github.io/rampensau,Free,https://meodai.github.io/rampensau,The RampenSau color ramp generator is available in a public playground.,200
+Developer Tools,Khroma,https://www.khroma.co,Free,https://www.khroma.co,The public color preference tool generates combinations for designers.,200
+Developer Tools,Muzli Colors,https://colors.muz.li,Free,https://colors.muz.li,The color palette explorer provides public previews and color tools.,200
+Developer Tools,BGJar,https://bgjar.com,Free,https://bgjar.com,BGJar offers the SVG background generator at no charge.,200
+Developer Tools,Randoma11y,https://randoma11y.com,Free,https://randoma11y.com,Accessible random color combinations are available directly.,200
+Developer Tools,PaletteMaker,https://palettemaker.com/app,Free,https://palettemaker.com/,PaletteMaker explicitly offers all current palette features for free.,200
+Developer Tools,UI Colors,https://uicolors.app/create,Freemium,https://uicolors.app/create,The color generator is available directly with a Pro upgrade.,200
+Developer Tools,Fffuel,https://fffuel.co,Free,https://fffuel.co,The site offers free generative and SVG tools.,200
+Developer Tools,Haikei,https://haikei.app,Free,https://haikei.app/pricing/,The pricing page lists free generators with a future Pro plan.,200
+Developer Tools,Realtime Colors,https://www.realtimecolors.com,Free,https://www.realtimecolors.com,The palette preview and export tools are offered at no charge.,200
+Developer Tools,Super Color Palette,https://supercolorpalette.com,Free,https://supercolorpalette.com,The generator explicitly offers free palette creation and export.,200
+Developer Tools,Charco Design,https://dribbble.com/shots/17398500-Grads-V2-0-Free-gradients,Free,https://dribbble.com/shots/17398500-Grads-V2-0-Free-gradients,The creator's published preview is free to view. The original download domain is now parked.,202
+Developer Tools,Hexful,https://hexful.com,Free,https://hexful.com,The online picker is free with sponsorship available.,200
+Developer Tools,Backgrounds Supply,https://www.backgrounds.supply,Freemium,https://www.backgrounds.supply,Free gradient tools and presets are available alongside paid full access.,200
+Developer Tools,Web Gradients,https://webgradients.com,Free,https://webgradients.com,The 180 CSS gradients are offered for personal and commercial use.,200
+Developer Tools,MakeToKnow Color Picker,https://maketoknow.com/color-picker-from-image/,Free,https://maketoknow.com/color-picker-from-image/,The browser tool picks colors from images free of charge.,200
+Developer Tools,Cubic Bezier,https://cubic-bezier.com,Free,https://cubic-bezier.com,The interactive cubic Bezier editor is publicly usable.,200
+Developer Tools,Bezier Easing Editor,https://gre.github.io/bezier-easing-editor/,Free,https://gre.github.io/bezier-easing-editor/,The easing editor is hosted as a public GitHub Pages tool.,200
+Developer Tools,easings.co,https://easings.co,Free,https://easings.co,The editor provides public curve previews and easing values.,200
+Developer Tools,MOJS Curve Editor,https://github.com/mojs/mojs-curve-editor,Free,https://github.com/mojs/mojs-curve-editor,The curve editor source is publicly available on GitHub.,200
+Developer Tools,Devicon,https://devicon.dev,Free,https://devicon.dev,The programming icons are published under the MIT license.,200
+Developer Tools,ShapeShifter,https://shapeshifter.design,Free,https://shapeshifter.design,The animation editor runs as a public web tool.,200
+Developer Tools,Mapshaper,https://mapshaper.org,Free,https://mapshaper.org,The map editor exposes direct file import and editing.,200
+Developer Tools,Lucide,https://lucide.dev,Free,https://lucide.dev/license,The icon set is available under a permissive license.,200
+Developer Tools,Phosphor Icons,https://phosphoricons.com,Free,https://phosphoricons.com,The Phosphor family provides openly licensed icons.,200
+Developer Tools,Tabler Icons,https://tabler.io/icons,Free,https://tabler.io/icons,The icon set is open source. Separate template bundles are optional.,200
+Developer Tools,Remix Icons,https://remixicon.com,Free,https://remixicon.com,The official library publishes open source icons.,200
+Developer Tools,Box Icons,https://boxicons.com,Freemium,https://boxicons.com/pricing,The free icon collection is supplemented by paid Pro variants.,200
+Developer Tools,CSS GG,https://css.gg,Free,https://css.gg,The CSS icon library offers public snippets and downloads.,200
+Developer Tools,Iconoir,https://iconoir.com,Free,https://iconoir.com,Iconoir publishes free open source SVG icons.,200
+Developer Tools,Bootstrap Icons,https://icons.getbootstrap.com,Free,https://icons.getbootstrap.com,The official Bootstrap icon set is free and open source.,200
+Developer Tools,Line Icons,https://lineicons.com,Freemium,https://lineicons.com/pricing,The base icons are free and additional Pro icons require payment.,200
+Developer Tools,Iconmonstr,https://iconmonstr.com,Free,https://iconmonstr.com,Icons can be downloaded at no cost under the site license.,200
+Developer Tools,SVG Repo,https://www.svgrepo.com,Free,https://www.svgrepo.com,"SVG downloads are free, with individual asset licenses.",200
+Developer Tools,Svgl,https://svgl.app,Free,https://svgl.app,Logos are available in the public SVG library.,200
+Developer Tools,MingCute Icons,https://www.mingcute.com,Freemium,https://www.mingcute.com/animation,The base icons are open source. The animation collection offers free and paid licenses.,200
+Developer Tools,3dicons,https://3dicons.co,Freemium,https://3dicons.co,The base 3D icons are free with an optional Pro collection.,200
+Developer Tools,HugeIcons,https://hugeicons.com,Freemium,https://hugeicons.com,The library contains free icons and premium sets.,200
+Developer Tools,OpenMoji,https://openmoji.org,Free,https://openmoji.org,OpenMoji offers its emoji artwork under a Creative Commons license.,200
+Developer Tools,Flaticon,https://www.flaticon.com,Freemium,https://www.flaticon.com/pricing,Limited free downloads require attribution. Premium expands usage rights.,403
+Developer Tools,Icons8,https://icons8.com/icons,Freemium,https://icons8.com/icons/pricing,Free use requires attribution. Paid licenses are available.,403
+Developer Tools,Nucleo,https://nucleoapp.com,Freemium,https://nucleoapp.com,Free collections are available alongside the paid icon bundle.,200
+Developer Tools,Streamline,https://home.streamlinehq.com,Freemium,https://home.streamlinehq.com,Free icon sets are available alongside Streamline Pro.,200
+Developer Tools,UseAnimations,https://useanimations.com,Free,https://useanimations.com/license,The animated icons are MIT licensed.,200
+Developer Tools,React Symbols,https://react-symbols.vercel.app,Free,https://react-symbols.vercel.app,The file and folder icons are available in the public React library.,200
+Developer Tools,Pixel Art Icons,https://pixelarticons.com,Freemium,https://pixelarticons.com,Free SVG icons and paid premium packs are both offered.,200
+Developer Tools,Open Screenshot Generator,https://www.openscrgen.app/,Free,https://www.openscrgen.app/,The screenshot editor is free and open source.,200
+Developer Tools,Vuegg,https://vuegg.github.io,Free,https://vuegg.github.io,The Vue GUI generator is available as an open web project.,200
+Developer Tools,Mockup World,https://www.mockupworld.co,Free,https://www.mockupworld.co,The directory collects free PSD mockups.,200
+Developer Tools,Placeit,https://placeit.net,Freemium,https://placeit.net/free-templates,Selected templates are free. Subscription access covers the larger catalog.,Navigation failed
+Developer Tools,LS Graphics,https://www.ls.graphics,Freemium,https://www.ls.graphics,Free mockups are available alongside the paid subscription.,200
+Developer Tools,Good Mockups,https://goodmockups.com,Free,https://goodmockups.com,The gallery offers free PSD mockup downloads.,403
+Developer Tools,Fockups,https://fockups.com,Paid,https://filtergrade.com/product/fockups-8-fcked-up-mockups/,The featured mockup packs link to a commercial storefront.,200
+Developer Tools,Mockup Zone,https://www.mockup.zone,Freemium,https://artboard.studio/mockup,Linked Artboard Studio templates include free and premium mockups.,200
+Developer Tools,Mockuuups Studio,https://mockuuups.studio,Freemium,https://mockuuups.studio/pricing/,Some mockups are free for personal use with attribution. Full exports require a plan.,200
+Developer Tools,Mockup Cloud,https://www.mockupcloud.com,Freemium,https://www.mockupcloud.com,The store publishes free mockups alongside paid bundles.,200
+Developer Tools,Unblast,https://unblast.com/mockups,Free,https://unblast.com/mockups,The linked mockups collection offers free downloads.,200
+Developer Tools,Minimal Mockups,https://www.minimalmockups.com,Free,https://www.minimalmockups.com,Device mockups are free to edit and download.,200
+Developer Tools,Mockup Maison,https://mockup.maison,Freemium,https://mockup.maison,Free mockups are offered alongside subscriptions and paid licenses.,Navigation failed
+Developer Tools,Mockup Online,https://mockup-online.wannathis.one,Freemium,https://mockup-online.wannathis.one,Selected templates are free. Pro unlocks the full mockup library.,200
+Developer Tools,MockupApp,https://mockupapp.ls.graphics/banner/latest-free-mockups,Freemium,https://mockupapp.ls.graphics/pricing,The linked free selection is part of an app with paid Pro access.,200
+Developer Tools,Orbyt Studio,https://orbyt.studio,Paid,https://orbyt.studio,The shop sells individual mockups and a full catalog license.,200
+Developer Tools,Ply,https://www.ply.supply,Freemium,https://www.ply.supply,Free downloads are offered alongside premium PSD and Affinity assets.,200
+Developer Tools,Colortime,https://colortime.shop,Freemium,https://colortime.shop,The store offers freebies and paid bundles or full access.,200
+Developer Tools,Fonttrio,https://www.fonttrio.xyz/,Free,https://www.fonttrio.xyz/,Font pairings are browsable in the public catalog.,200
+Developer Tools,Google Fonts,https://fonts.google.com,Free,https://fonts.google.com,Fonts are distributed under open licenses.,200
+Developer Tools,Fontshare,https://www.fontshare.com,Free,https://www.fontshare.com,The collection is available without charge under the foundry licenses.,200
+Developer Tools,Fontsource,https://fontsource.org,Free,https://fontsource.org,The library distributes open source fonts for self-hosting.,200
+Developer Tools,The League of Moveable Type,https://www.theleagueofmoveabletype.com,Free,https://www.theleagueofmoveabletype.com,The foundry releases open source fonts for general use.,200
+Developer Tools,Velvetyne,https://velvetyne.fr,Free,https://velvetyne.fr,The foundry releases fonts under libre licenses.,200
+Developer Tools,Open Foundry,https://open-foundry.com/fonts,Free,https://open-foundry.com/fonts,The curated font library is available at no charge.,Navigation failed
+Developer Tools,type.lol,https://type.lol,Freemium,https://type.lol/changelog,The foundry index includes limited free search and unlimited Pro searches.,200
+Developer Tools,Fontfabric,https://www.fontfabric.com,Freemium,https://www.fontfabric.com,Free fonts and commercial font families are offered.,200
+Developer Tools,Pangram Pangram,https://pangrampangram.com,Paid,https://pangrampangram.com,Trial fonts are available. Production licenses are sold separately.,200
+Developer Tools,Fontesk,https://fontesk.com,Free,https://fontesk.com,The directory features free fonts with personal or commercial terms.,200
+Developer Tools,Free Typography,https://freetypography.com,Free,https://freetypography.com,The gallery curates free font downloads.,200
+Developer Tools,Font Brief,https://www.fontbrief.com/home,Free,https://www.fontbrief.com/fontbrief,Free font discovery requires newsletter registration.,200
+Developer Tools,Abstract Fonts,https://www.abstractfonts.com,Free,https://www.abstractfonts.com,The directory offers downloadable fonts with individual usage terms.,200
+Developer Tools,Fontspace,https://www.fontspace.com,Freemium,https://www.fontspace.com,Free personal-use fonts coexist with premium options.,403
+Developer Tools,Fonts Ninja,https://fonts.ninja,Freemium,https://fonts.ninja/terms-of-use,The browser extension is free. The marketplace sells font licenses.,403
+Developer Tools,Pixel Buddha,https://pixelbuddha.net/fonts,Freemium,https://pixelbuddha.net/fonts,Free fonts are available alongside subscription assets.,200
+Developer Tools,Future Fonts,https://www.futurefonts.com/fonts,Paid,https://www.futurefonts.com/fonts,The storefront sells licenses for in-progress and released fonts.,200
+Developer Tools,Ohno Type,https://ohnotype.co,Paid,https://ohnotype.co,The foundry lists commercial prices for its typefaces.,200
+Developer Tools,Superior Type,https://www.superiortype.com,Paid,https://superiortype.com/trials,Trial fonts are for testing before purchasing a license.,200
+Developer Tools,Beautiful Webtype,https://www.beautifulwebtype.com,Free,https://www.beautifulwebtype.com,The public guide showcases free open source fonts.,200
+Developer Tools,Fontsona,https://fontsona.ai,Free,https://fontsona.ai/pricing/,Public font pairings and a free account plan are available. Paid plans are announced and had yet to open.,200
+Developer Tools,Blush,https://blush.design,Freemium,https://blush.design/plans,A free illustration plan is available with optional Pro upgrades.,429
+Developer Tools,Storyset,https://storyset.com,Freemium,https://storyset.com/faqs,Free with attribution. Premium licensing removes the credit requirement.,200
+Developer Tools,ManyPixels,https://www.manypixels.co/gallery,Free,https://www.manypixels.co/gallery,The illustration gallery is free. Design services are separate.,Navigation failed
+Developer Tools,IRA Design,https://iradesign.io/gallery/illustrations,Free,https://iradesign.io/gallery/illustrations,The linked illustration gallery is free to use under its license.,200
+Developer Tools,Open Doodles,https://www.opendoodles.com,Free,https://www.opendoodles.com,Open source illustrations can be downloaded without charge.,200
+Developer Tools,Pixel True,https://www.pixeltrue.com/packs,Freemium,https://www.pixeltrue.com/packs,Free illustrations and premium packs are offered.,200
+Developer Tools,Fresh Folk,https://fresh-folk.com,Free,https://fresh-folk.com,Free for personal or noncommercial use under the stated license.,200
+Developer Tools,Shapefest,https://www.shapefest.com,Freemium,https://www.shapefest.com,Selected packs are free at reduced resolution. Full access is paid.,200
+Developer Tools,Characterz,https://characterz.design,Freemium,https://characterz.design,A free PNG selection is available. The full library and source files cost extra.,200
+Developer Tools,Free Illustrations,https://freeillustrations.xyz,Free,https://freeillustrations.xyz,The directory curates free illustration resources.,200
+Developer Tools,Illlustrations,https://illlustrations.co,Freemium,https://illlustrations.co/pricing,A permanent free plan is offered alongside Pro and lifetime upgrades.,200
+Developer Tools,Getillustrations,https://www.getillustrations.com,Freemium,https://getillustrations.com/free-illustrations/,Free packs with attribution complement the paid illustration library.,403
+Developer Tools,Notioly,https://notioly.com,Paid,https://notioly.com,The full collection requires a purchase. Only a test pack is offered separately.,200
+Developer Tools,Open Stickers,https://openstickers.craftwork.design,Free,https://openstickers.craftwork.design,This specific sticker collection is free to download.,200
+Developer Tools,Handz,https://www.handz.design,Freemium,https://www.handz.design,The site offers free and premium hand illustration packs.,200
+Developer Tools,Durves,https://www.durves.com,Free,https://www.durves.com,The public pattern tool exposes PNG and SVG export.,200
+Developer Tools,Doodle Ipsum,https://doodleipsum.com,Free,https://doodleipsum.com,The placeholder illustration generator is publicly usable.,200
+Developer Tools,Userpics,https://userpics.craftwork.design,Free,https://userpics.craftwork.design,The linked set includes 100 free profile pictures.,200
+Developer Tools,3D Icons,https://www.3dicons.com,Freemium,https://www.3dicons.com/api/metal-icons,Personal downloads are free with credit. Commercial use requires payment.,200
+Developer Tools,Humans 3.0,https://humans.wannathis.one,Paid,https://humans.wannathis.one,The collection requires a purchase or subscription. A demo is available.,200
+Developer Tools,DesEngs,https://desengs.com/,Free,https://desengs.com/,Public directory of design engineering references.,200
+Developer Tools,Design Engineer Tools,https://designengineer.tools/,Free,https://designengineer.tools/,Public navigation and resource directory.,200
+Developer Tools,Modulify,https://modulify.ai/templates,Free,https://modulify.ai/templates,The linked template collection offers templates free to clone.,200
+Developer Tools,SkillsMP,https://skillsmp.com/,Freemium,https://skillsmp.com/pricing,Free search and export allowances with paid upgrades.,403
+Developer Tools,GitHub Skills Search,https://github.com/search?q=skills&type=repositories,Free,https://github.com/search?q=skills&type=repositories,GitHub repository search is publicly accessible.,200
+Developer Tools,GitHub Trending Developers,https://github.com/trending/developers,Free,https://github.com/trending/developers,Public list of trending GitHub developers.,200
+Developer Tools,Shots,https://www.shots.so,Free,https://www.shots.so,The linked mockup generator explicitly offers free exports.,200
+Developer Tools,Rotato,https://rotato.app,Freemium,https://rotato.app/blog/releases/2026-12-05-rotato-163,Watermarked exports are free. Licenses unlock unrestricted output.,200
+Developer Tools,Animo,https://animos.app,Freemium,https://animos.app,720p exports are free. HD exports cost money.,200
+Developer Tools,Ditther,https://www.ditther.com,Freemium,https://www.ditther.com/pricing/,Core effects and 720p exports are free. Paid tiers unlock more effects and higher resolutions.,200
+Developer Tools,Asciinator,https://asciinator.app,Free,https://asciinator.app,Public image-to-ASCII editor with PNG and SVG exports.,200
+Developer Tools,ASC11,https://asc11.com,Freemium,https://asc11.com,Free conversion accepts 1 MB files. Pro raises the limit.,200
+Developer Tools,Dot Shader,https://iamnoman.com/dot,Free,https://iamnoman.com/dot,Chrome loaded the public shader editor and its controls without login.,200
+Developer Tools,Gradientool,https://www.gradientool.com,Free,https://www.gradientool.com,Public gradient editor with randomization and color controls.,200
+Developer Tools,Photogradient,https://photogradient.com,Free,https://photogradient.com,Public mesh gradient editor with a download control.,200
+Developer Tools,Grainrad,https://grainrad.com,Free,https://grainrad.com,The public grain editor accepts media without signing in.,200
+Developer Tools,Symbl,https://symbl.space,Freemium,https://symbl.space/pricing,Building and keeping brandbooks private is free. Publishing costs money.,200
+Developer Tools,UIFonts,https://www.uifonts.app,Free,https://www.uifonts.app,Public interactive font preview with UI layouts and font controls.,200
+Developer Tools,Postspark,https://postspark.app,Freemium,https://postspark.app/pricing,Free screenshot editing and paid upgrades.,200
+Developer Tools,Zoxilsi Studio,https://studio.zoxilsi.cc,Free,https://studio.zoxilsi.cc,Public gradient editor with controls and export.,200
+Developer Tools,UIAble,https://uiable.com,Freemium,https://uiable.com/pricing,Free shadcn blocks and paid Pro templates and dashboards.,200
+Developer Tools,MicroKit UI,https://microkit.co,Free,https://microkit.co,Copyable interactions are published in an MIT-licensed repository.,200
+Developer Tools,Liquid Glass,https://glass.samasante.com,Free,https://glass.samasante.com,Public live DOM refraction playground and source code.,200
+Developer Tools,Circle Loaders,https://circleloaders.dominikakissi.com,Free,https://circleloaders.dominikakissi.com,Public gallery of loader variants and SVG examples.,200
+Developer Tools,Anime.js,https://animejs.com,Free,https://animejs.com,The publisher explicitly makes the animation engine free.,200
+Developer Tools,Get ArtCraft,https://getartcraft.com/apps,Free,https://getartcraft.com/apps,The linked native apps are open source and free to use. ArtCraft Studio is separate.,200
+Developer Tools,Pic2SVG,https://pic2svg.com,Freemium,https://pic2svg.com/pricing/,Basic SVG exports are free for personal use. Paid plans unlock extra formats and commercial use.,200
+Developer Tools,SpokesX Video Safe-Zone Checker,https://www.spokesx.com/tools/short-form-video-specs-checker,Free,https://www.spokesx.com/tools/short-form-video-specs-checker,The linked checker runs in the browser without login or payment.,200
+Developer Tools,PixelArtHive,https://pixelarthive.com/,Free,https://pixelarthive.com/,Browser image conversion and upscaling are free without sign-in.,200
+Developer Tools,Prism,https://thamaraiselvans2005.github.io/prism/,Free,https://thamaraiselvans2005.github.io/prism/,Interactive checkout demo and translation comparison are publicly accessible.,200
+Developer Tools,Refero Styles,https://styles.refero.design,Free,https://styles.refero.design,The linked public style library provides examples and copyable DESIGN.md files.,200
+Developer Tools,TypeUI,https://typeui.sh,Freemium,https://typeui.sh/pricing,Free accounts can explore the library. Pro unlocks further access.,200
+Developer Tools,designmd.supply,https://designmd.supply,Free,https://designmd.supply,The public open-source tool generates style guides from public domains.,200
+Developer Tools,Neuform,https://neuform.ai,Freemium,https://neuform.ai/pricing,The free plan can browse public templates. Generation beyond the trial uses paid plans.,200
+Developer Tools,DesignMD,https://designmd.me,Freemium,https://designmd.me,Browsing and saving public designs are free. AI editing uses paid credits.,200
+Developer Tools,getdesign.md,https://getdesign.md,Freemium,https://getdesign.md/pricing,A free tier is available. Paid plans add private projects and AI credits.,200
+Developer Tools,Niblet,https://niblet.pymodel.com/,Freemium,https://niblet.pymodel.com/pricing,Free local design skill and public previews. Full hosted catalogue and MCP require Pro.,200
+Developer Tools,DESIGNmd,https://designmd.ai,Free,https://designmd.ai,The site offers hundreds of public DESIGN.md files to browse and use.,200
+Developer Tools,Impeccable,https://impeccable.style/,Freemium,https://impeccable.style/pro,The design skill is free. Impeccable Pro adds paid tooling.,200
+Developer Tools,Three.js Skills,https://github.com/cloudai-x/threejs-skills,Free,https://github.com/cloudai-x/threejs-skills,Public repository with downloadable Three.js agent skills.,200
+Developer Tools,Higgsfield,https://higgsfield.ai/,Freemium,https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include,Free plan offers limited generations. Paid plans add credits and capabilities.,200
+Developer Tools,Brag,https://github.com/latent-spaces/brag,Free,https://github.com/latent-spaces/brag,The linked video skill is free and open source. Optional provider costs are separate.,200
+Developer Tools,MCP for Blender,https://github.com/ahujasid/mcp-for-blender,Free,https://github.com/ahujasid/mcp-for-blender,The connector is open source. Optional external AI generators have separate costs.,200
+Developer Tools,Seele AI,https://www.seeles.ai/,Freemium,https://www.seeles.ai/pricing,There is a free plan with Koins and paid upgrades.,200
+Developer Tools,OpenAI Dots,https://openai.com/index/introducing-dots/,Paid,https://openai.com/index/introducing-dots/,Dots requires an eligible paid ChatGPT plan.,403
+Developer Tools,Orkas,https://orkas.ai/,Freemium,https://orkas.ai/pricing/,Free desktop app with bring-your-own-provider support. Managed credits and larger usage cost money.,200
+Developer Tools,InkRoom Image MCP,https://inkroom.ai/en/solutions/mcp-server,Paid,https://inkroom.ai/en/plans,"Generation requires an account, MCP token and paid credits. Previews only estimate costs.",200
+Developer Tools,Kite (kite.new),https://kite.new,Freemium,https://kite.new/pricing,Free starter plan with a paid per-editor Pro plan.,200
+Developer Tools,openmotion.design,https://openmotion.design/,Free,https://openmotion.design/,The official FAQ lists a free plan. A Pro plan is described as a future possibility.,200
+Developer Tools,Gooey (Jakub Antalik),https://gooey.jakubantalik.com/,Free,https://www.npmjs.com/package/liquid-gooey,The author moved the React library to Libraries.dev. Its published package has an MIT license.,200
+Developer Tools,Kitbitz,https://kitbitz.art/,Free,https://kitbitz.art/,The publisher offers free illustrations for commercial use under its license.,200
+Developer Tools,Renotch,https://github.com/yosaiy/renotch,Free,https://github.com/yosaiy/renotch,The linked Re:notch source code is publicly downloadable.,200
+Developer Tools,Animations.dev,https://animations.dev,Paid,https://animations.dev,The complete animation course is paid. The free chapters are previews.,200
+Developer Tools,Easing.dev,https://www.easing.dev,Free,https://www.easing.dev,Public easing editor with interactive graph controls and presets.,200
+Developer Tools,UI Land,https://ui.land,Free,https://ui.land,Public digital library with browsable resources.,200
+Developer Tools,Fancy Components,https://www.fancycomponents.dev,Free,https://www.fancycomponents.dev,The publisher distributes its animation components as free open source.,Navigation failed
+Developer Tools,Interfaces.dev,https://interfaces.dev,Paid,https://interfaces.dev,Full magazine access requires a subscription or a lifetime purchase. Sample issues are previews.,200
+Developer Tools,cmdk,https://github.com/dip/cmdk,Free,https://github.com/dip/cmdk,Public source and package for the command menu component.,200
+Developer Tools,Morphrig,https://morphrig.dev,Free,https://morphrig.dev,Public interactive lessons and demos for icon morphing.,200
+Developer Tools,UI Playbook,https://uiplaybook.dev,Free,https://uiplaybook.dev,Public UI pattern documentation and search.,200
+Developer Tools,UI Camera,https://ui.camera,Pricing unverified,https://ui.camera,The app opens with demos and free sign-up. Export pricing and the scope of free access are unclear.,200
+Developer Tools,CRD UI,https://crd-ui.juanda.co/,Free,https://crd-ui.juanda.co/,Public documentation and installation instructions for a reusable credit card component.,200
+Developer Tools,DesignEng Club,https://designeng.club/,Free,https://www.designeng.club/join,Public project showcase and newsletter. Community events and membership are separate.,200
+Developer Tools,ReMynd,https://remyndai.com,Freemium,https://remyndai.com/pricing,"The free plan includes local capture, search and MCP. Paid plans add features and cloud backups.",200
+Prompts,prompts.chat,https://prompts.chat,Free,https://prompts.chat,"Free, open-source prompt library. Hosting services are separate.",200
+Prompts,ChatGPT Shortcut,https://www.aishort.top/en,Free,https://www.aishort.top/en,Public searchable prompt library with copy controls.,200
+Prompts,The Big Prompt Library,https://github.com/0xeb/TheBigPromptLibrary,Free,https://github.com/0xeb/TheBigPromptLibrary,Public repo contents and downloadable prompt files.,200
+Prompts,Leaked System Prompts,https://github.com/jujumilk3/leaked-system-prompts,Free,https://github.com/jujumilk3/leaked-system-prompts,Public repo contents and downloadable prompt files.,200
+Prompts,Awesome AI System Prompts,https://github.com/dontriskit/awesome-ai-system-prompts,Free,https://github.com/dontriskit/awesome-ai-system-prompts,Public prompt resource list and source-linked examples.,200
+Prompts,MotionSites AI,https://motionsites.ai/,Freemium,https://motionsites.ai/,Public free templates alongside premium prompts and templates.,200
+Prompts,Jiro Build,https://jiro.build/,Freemium,https://jiro.build/pricing,Free template collection and a paid premium library.,200
+Prompts,SceneAI,https://sceneai.art/,Freemium,https://sceneai.art/pricing,"Free designs, backgrounds and gradients remain available without a subscription.",200
+Prompts,ScrollTide,https://scrolltide.co,Freemium,https://scrolltide.co/pricing,Offers free templates plus paid premium templates and prompts.,200
+Prompts,Prompt Motion,https://prompt-motion.com/,Freemium,https://prompt-motion.com/pro,A free public prompt library with a paid Pro skill and features.,200
+Prompts,Prompt Engineering Guide,https://www.promptingguide.ai/,Free,https://www.promptingguide.ai/,The guide and its chapters are public. Linked training offers are separate.,200
+Prompts,Awesome Prompt Engineering,https://github.com/promptslab/Awesome-Prompt-Engineering,Free,https://github.com/promptslab/Awesome-Prompt-Engineering,Public prompt engineering resource list. Third-party course fees are separate.,200
+Prompts,ChatGPT Personas,https://github.com/f/awesome-chatgpt-prompts,Free,https://github.com/f/awesome-chatgpt-prompts,Public prompts repository. Optional hosted services are separate.,200
