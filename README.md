@@ -20,7 +20,7 @@ directly at the resource itself, grouped by category:
 |---|---|
 | Component Libraries | 173 |
 | Design Inspiration | 124 |
-| Developer Tools | 182 |
+| Developer Tools | 183 |
 | Design Systems | 20 |
 | AI Design Prompts | 13 |
 

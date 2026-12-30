@@ -66,6 +66,7 @@
 - [UseAnimations](https://useanimations.com) — Free · animated icons
 - [React Symbols](https://react-symbols.vercel.app) — Free · React icons
 - [Pixel Art Icons](https://pixelarticons.com) — Freemium · pixel icons
+- [Kerincing Icons](https://kerincing.vercel.app/) — Free · 3,000+ animated SVG icons that move and play a sound, 11 styles, MIT licensed
 
 ## Mockups & screenshots
 
