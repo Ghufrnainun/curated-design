@@ -111,6 +111,7 @@
 - [Ohno Type](https://ohnotype.co) — type foundry
 - [Superior Type](https://www.superiortype.com) — type foundry
 - [Beautiful Webtype](https://www.beautifulwebtype.com) — web font showcase
+- [Fontsona](https://fontsona.ai) — freemium: 123 open-source font pairings to copy without an account; a free account puts your own fonts in AI tools, and a few AI features use credits
 
 ## Illustrations & assets
 
