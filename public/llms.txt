@@ -9,5 +9,5 @@
 - [Component Libraries](https://design.ghuf.app/components/): 173 resources
 - [Design Systems](https://design.ghuf.app/systems/): 20 resources
 - [Design Inspiration](https://design.ghuf.app/inspiration/): 124 resources
-- [Developer Tools](https://design.ghuf.app/tools/): 180 resources
+- [Developer Tools](https://design.ghuf.app/tools/): 182 resources
 - [Prompts](https://design.ghuf.app/prompts/): 13 resources
