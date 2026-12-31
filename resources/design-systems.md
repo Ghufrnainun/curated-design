@@ -20,3 +20,4 @@
 - [Steep](https://steep.app) — Free
 - [Superpower](https://superpower.com) — Free
 - [Crafted by GC](https://dala.craftedbygc.com) — Free
+- [craftui.design](https://craftui.design) — Freemium · shadcn design system with 30 themes, 240 blocks, 16 templates, 180 screen states and AI rule files; free starter (3 themes, 2 templates, no login), $79 one-time lifetime pass for all

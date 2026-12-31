@@ -21,7 +21,7 @@ directly at the resource itself, grouped by category:
 | Component Libraries | 173 |
 | Design Inspiration | 124 |
 | Developer Tools | 183 |
-| Design Systems | 20 |
+| Design Systems | 21 |
 | AI Design Prompts | 13 |
 
 Descriptions start with the pricing label. See the [December 2026 pricing audit](docs/pricing-audit.csv) for sources and access notes.
